@@ -10,6 +10,15 @@ A searchable directory of **80 venture capital firms** and **20 angel networks o
 
 The HTML page works from a local repository copy and is suitable for GitHub Pages. It supports name search, category filtering, and CSV/JSON downloads.
 
+## Extended dataset (`data/`)
+
+Beyond the 100-entry core list above, `data/` holds a broader research dataset:
+
+- [`data/investors_extended.csv`](data/investors_extended.csv) / [`.json`](data/investors_extended.json): 378 investors across VC, PE, corporate VC, family offices, government funds, DFIs, venture debt, accelerators and more, with stage, sector and base city.
+- [`data/angel_investors.csv`](data/angel_investors.csv) / [`.json`](data/angel_investors.json): 364 individual angel investors, with public professional background, base city, sector, stage and publicly reported investments.
+
+Coverage is uneven. Angels are named only where public sources (press, angel-network pages, ecosystem lists) name them, and many states and union territories are thin or empty. These files contain no personal contact details; please correct or remove an entry via an issue.
+
 ## Scope and limitations
 
 Organizations were selected based on public association with venture investing, startup investment platforms, or angel networks in India. This list does not promise that an organization is currently investing, accepts unsolicited pitches, or fits a particular company. Confirm details on each linked official website before outreach.

@@ -1,0 +1,2914 @@
+[
+ {
+  "angel_investor": "Aakrit Vaish",
+  "role_background": "Co-founder Haptik; Activate",
+  "base": "Bengaluru",
+  "sector_focus": "AI",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Aarti Nandlal Wadhwa",
+  "role_background": "Entrepreneur & investor, Nandlal Pokardas & Co; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Abdul Qadir",
+  "role_background": "Chairman, ETA Ascon Group; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Abhijeet Pai",
+  "role_background": "Co-founder, Gruhas",
+  "base": "Bengaluru",
+  "sector_focus": "Proptech, consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Abhilash Sonwane",
+  "role_background": "Angel investor",
+  "base": "Ahmedabad, Gujarat",
+  "sector_focus": "High-tech, retail, product-led SaaS",
+  "stage": "Seed",
+  "notable_investments": "ShipTurtle, Celcius"
+ },
+ {
+  "angel_investor": "Abhiraj Bhal",
+  "role_background": "Co-founder Urban Company",
+  "base": "Gurugram",
+  "sector_focus": "Consumer services",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Abhishek Bhatewara",
+  "role_background": "Business head, Rohan Builders; director, Clique Solar",
+  "base": "Pune",
+  "sector_focus": "Real estate, cleantech, multi-sector",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Abhishek Goyal",
+  "role_background": "Co-founder Tracxn",
+  "base": "Bengaluru",
+  "sector_focus": "SaaS",
+  "stage": "Seed",
+  "notable_investments": "Iztri, UniqYou, Hoola Health"
+ },
+ {
+  "angel_investor": "Abhishek Rungta",
+  "role_background": "Founder & CEO, Indus Net Technologies",
+  "base": "Kolkata",
+  "sector_focus": "Tech, SaaS",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Aditi Chaurasia",
+  "role_background": "Co-founder, Indore Startup Community",
+  "base": "Indore, Madhya Pradesh",
+  "sector_focus": "SaaS, hiring tech, marketplaces",
+  "stage": "Pre-seed / angel",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Aditya Mirza",
+  "role_background": "MD, KLDiscovery India; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ajay Data",
+  "role_background": "Founder & CEO, XgenPlus; Data Group of Industries; RAIN founder-member",
+  "base": "Jaipur, Rajasthan",
+  "sector_focus": "IT/SaaS, internet, consumer tech",
+  "stage": "Seed / pre-Series A",
+  "notable_investments": "Yufta, ChalogeKya/Locus Transit"
+ },
+ {
+  "angel_investor": "Ajeet Khurana",
+  "role_background": "Angel & mentor",
+  "base": "Mumbai",
+  "sector_focus": "Crypto, fintech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ajit A. Moopan",
+  "role_background": "Angel via Kerala Angel Network",
+  "base": "Kerala",
+  "sector_focus": "Healthcare, pharma, sector-agnostic",
+  "stage": "Early to growth",
+  "notable_investments": "FemiSafe, Zappyhire, Premagic"
+ },
+ {
+  "angel_investor": "Ajit Kumar Chordia",
+  "role_background": "MD, Olympia Group India; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Alkesh Agarwal",
+  "role_background": "Angel via Seeders syndicate",
+  "base": "Kolkata, West Bengal",
+  "sector_focus": "SMEs, early-stage startups",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Alok Mittal",
+  "role_background": "Co-founder Indifi; ex-Canaan India; IAN",
+  "base": "Delhi",
+  "sector_focus": "Fintech",
+  "stage": "Seed",
+  "notable_investments": "Wysa, GoKwik, Cuelearn, Leap.Club, Gromo"
+ },
+ {
+  "angel_investor": "Alok Ramsisaria",
+  "role_background": "CEO, Grazitti Interactive; co-founder, Chandigarh Angels Network",
+  "base": "Panchkula / Chandigarh",
+  "sector_focus": "SaaS, martech, enterprise tech, AI",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Aloke Bajpai",
+  "role_background": "Co-founder & CEO, ixigo",
+  "base": "Gurugram",
+  "sector_focus": "Traveltech, consumer apps, SaaS",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Aman Gupta",
+  "role_background": "Co-founder boAt; Shark Tank India",
+  "base": "Delhi",
+  "sector_focus": "Consumer brands",
+  "stage": "Seed",
+  "notable_investments": "Shiprocket, Skippi Ice Pops, The Renal Project, Anveshan"
+ },
+ {
+  "angel_investor": "Aman Shahpuri",
+  "role_background": "Lead, Lucknow Angel Network",
+  "base": "Lucknow, Uttar Pradesh",
+  "sector_focus": "Digital media, technology, second-tier city startups",
+  "stage": "Pre-seed to early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Amar Habibullah",
+  "role_background": "Mentor, Lucknow Angel Network",
+  "base": "Lucknow, Uttar Pradesh",
+  "sector_focus": "Payments, fintech, business development",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Amit Ghule",
+  "role_background": "Early-stage investor (listed as VC)",
+  "base": "Pune, Maharashtra",
+  "sector_focus": "Deeptech, photonics",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Amit Gupta",
+  "role_background": "Co-founder & CEO, Yulu",
+  "base": "Bengaluru",
+  "sector_focus": "Mobility, consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Amit Jain",
+  "role_background": "Founder CarDekho; Shark Tank India",
+  "base": "Jaipur",
+  "sector_focus": "Auto, consumer tech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Amit Lakhotia",
+  "role_background": "Founder & CEO, Park+; ex-Paytm VP",
+  "base": "Gurugram",
+  "sector_focus": "Consumer, mobility, fintech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Amit Ranjan",
+  "role_background": "Co-founder SlideShare",
+  "base": "Delhi",
+  "sector_focus": "Consumer internet",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Amit Somani",
+  "role_background": "Managing partner, Prime Venture Partners",
+  "base": "Bengaluru",
+  "sector_focus": "Fintech, SaaS, health, logistics",
+  "stage": "Seed",
+  "notable_investments": "Ezetap, MoneyTap, NiYO, Recko"
+ },
+ {
+  "angel_investor": "Amrish Rau",
+  "role_background": "CEO, Pine Labs (ex-Citrus Pay)",
+  "base": "Bengaluru",
+  "sector_focus": "Fintech",
+  "stage": "Seed",
+  "notable_investments": "Sipay, Amica Finance, Jupiter"
+ },
+ {
+  "angel_investor": "Anand Chandrasekaran",
+  "role_background": "Ex-Bharti Airtel, Facebook",
+  "base": "Bengaluru / US",
+  "sector_focus": "Consumer, AI",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Anand Deshpande",
+  "role_background": "Individual angel",
+  "base": "Pune, Maharashtra",
+  "sector_focus": "Enterprise software, deeptech, therapeutic devices",
+  "stage": "Seed / early",
+  "notable_investments": "GrowthPal, Serigen, BlockFenders"
+ },
+ {
+  "angel_investor": "Anand Govindaluri",
+  "role_background": "Founder & CEO, Govin Capital",
+  "base": "Bengaluru",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Anand Ladsariya",
+  "role_background": "Angel; Mumbai Angels & IAN member",
+  "base": "Mumbai",
+  "sector_focus": "B2B, manufacturing, consumer internet",
+  "stage": "Seed",
+  "notable_investments": "OYO, Myntra, Tata 1mg, ConfirmTkt, Uniphore, Fynd"
+ },
+ {
+  "angel_investor": "Anand Mahindra",
+  "role_background": "Chairman, Mahindra Group",
+  "base": "Mumbai",
+  "sector_focus": "Mobility, consumer",
+  "stage": "Seed to Series A",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Anas Rahman Junaid",
+  "role_background": "ARJUNAID Ventures / Callapina",
+  "base": "Kerala / US",
+  "sector_focus": "SaaS, fintech",
+  "stage": "Pre-seed to Seed",
+  "notable_investments": "Zoko, Aisle, CrossPay"
+ },
+ {
+  "angel_investor": "Aneesh Reddy",
+  "role_background": "Co-founder & CEO, Capillary Technologies",
+  "base": "Bengaluru",
+  "sector_focus": "SaaS, retail tech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Anil Chopra",
+  "role_background": "Individual angel (Pune region ties)",
+  "base": "Pune region",
+  "sector_focus": "SaaS, B2B software",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Anil Counto",
+  "role_background": "Goa Angel Network",
+  "base": "Goa",
+  "sector_focus": "Multi-sector",
+  "stage": "Early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Aniruddha Malpani",
+  "role_background": "Founder, Malpani Ventures; IVF specialist",
+  "base": "Mumbai",
+  "sector_focus": "Healthtech, edtech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Anjali Bansal",
+  "role_background": "Founder, Avaana Capital; ex-Spencer Stuart",
+  "base": "Mumbai",
+  "sector_focus": "Climate, consumer, fintech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ankit Agrawal",
+  "role_background": "Individual angel",
+  "base": "Gurugram, Haryana",
+  "sector_focus": "Fintech, insurtech, enterprise apps",
+  "stage": "Seed / angel",
+  "notable_investments": "ENSUREDIT, Heseos (₹25 lakh)"
+ },
+ {
+  "angel_investor": "Ankit Nagori",
+  "role_background": "Co-founder Curefoods; ex-Flipkart",
+  "base": "Bengaluru",
+  "sector_focus": "Food, consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ankur Warikoo",
+  "role_background": "Founder, nearbuy; content creator",
+  "base": "Delhi",
+  "sector_focus": "Consumer, edtech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Anoop Mathur",
+  "role_background": "Founder, CIO Angel Network; president CORE Media",
+  "base": "Delhi",
+  "sector_focus": "Enterprise tech, B2B",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Anuj Bihani",
+  "role_background": "Founder, Impaqt Robotics; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Anuj Munot",
+  "role_background": "Commercial director, Kalpataru Ltd",
+  "base": "Mumbai",
+  "sector_focus": "Real estate, proptech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Anuj Srivastava",
+  "role_background": "Co-founder & CEO, Livspace",
+  "base": "Bengaluru",
+  "sector_focus": "Consumer, proptech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Anupam Mittal",
+  "role_background": "Founder, Shaadi.com / People Group; Shark Tank India",
+  "base": "Mumbai",
+  "sector_focus": "Consumer tech",
+  "stage": "Seed",
+  "notable_investments": "Ola, Druva, Rapido, Trell"
+ },
+ {
+  "angel_investor": "Anusha Narayanan",
+  "role_background": "Trustee & director, Sri Nataraja Trust; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Apoorva Ranjan Sharma",
+  "role_background": "Co-founder Venture Catalysts",
+  "base": "Mumbai",
+  "sector_focus": "Multi-sector",
+  "stage": "Pre-seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Aprameya Radhakrishna",
+  "role_background": "Co-founder TaxiForSure, Koo",
+  "base": "Bengaluru",
+  "sector_focus": "Consumer, social",
+  "stage": "Seed",
+  "notable_investments": "GoodGudi, Cent, Basil"
+ },
+ {
+  "angel_investor": "Apurva Chamaria",
+  "role_background": "Ex-CRO, RateGain; marketing executive",
+  "base": "Delhi",
+  "sector_focus": "SaaS, consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Apurva Salarpuria",
+  "role_background": "Co-founder, Calcutta Angels Network",
+  "base": "Kolkata, West Bengal",
+  "sector_focus": "Travel, fintech, apparel, CRM, martech",
+  "stage": "Seed / early",
+  "notable_investments": "Castler, Bookingjini, mCaffeine"
+ },
+ {
+  "angel_investor": "Aravind Ramamoorthy",
+  "role_background": "Leadership team partner, PwC India; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Arjun Rao",
+  "role_background": "General partner, Speciale Invest",
+  "base": "Chennai",
+  "sector_focus": "Deeptech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Arjun Vaidya",
+  "role_background": "Founder, Verinvest; founder Dr. Vaidya's",
+  "base": "Mumbai",
+  "sector_focus": "Consumer brands, D2C",
+  "stage": "Seed",
+  "notable_investments": "Mannlich, Peep Beauty"
+ },
+ {
+  "angel_investor": "Arun Kumar Subbaiya",
+  "role_background": "Founder, Vardisha Ventures; angel since 2016",
+  "base": "Coimbatore, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Arun Miranda",
+  "role_background": "CMD, Astrotech Steels; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Arundathi Krishna",
+  "role_background": "Joint MD, Sundram Fasteners; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Arvind Selvakesari",
+  "role_background": "Senior associate, Strategy&; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ashish Hemrajani",
+  "role_background": "Founder & CEO, BookMyShow",
+  "base": "Mumbai",
+  "sector_focus": "Consumer, media",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ashish Kacholia",
+  "role_background": "Public-markets investor; also backs private startups",
+  "base": "Mumbai",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed to Growth",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ashish Kashyap",
+  "role_background": "Founder INDmoney / ibibo",
+  "base": "Delhi",
+  "sector_focus": "Fintech, consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ashish Mehta",
+  "role_background": "MD, Metexim Sourcing & Flowmat Engg; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ashneer Grover",
+  "role_background": "Co-founder BharatPe (ex); Third Unicorn",
+  "base": "Delhi",
+  "sector_focus": "Fintech, consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ashwini Deshpande",
+  "role_background": "Individual angel; active in ecosystem since 1998",
+  "base": "Pune, Maharashtra",
+  "sector_focus": "Enterprise apps, consumer, design-led brands",
+  "stage": "Seed / early",
+  "notable_investments": "WickedGud, InfoBay"
+ },
+ {
+  "angel_investor": "Balagopal Chandrasekhar",
+  "role_background": "Founder-president, TiE Kerala; ex-medical devices entrepreneur",
+  "base": "Kochi, Kerala",
+  "sector_focus": "Sector-agnostic",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Balakrishnan S",
+  "role_background": "Founder & CEO, ANB Systems; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Baskar Raj Ceri D",
+  "role_background": "Founder, ApnaTech; ex-MD NI India; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Bharat Banka",
+  "role_background": "Set up Aditya Birla PE; advisor Sterlite Technologies",
+  "base": "Mumbai",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Bharat Garg",
+  "role_background": "Director, Pulkit TMT; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Bhavin Turakhia",
+  "role_background": "Founder Zeta, Flock",
+  "base": "Mumbai / Dubai",
+  "sector_focus": "SaaS, fintech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Bhavish Aggarwal",
+  "role_background": "Co-founder & CEO, Ola / Ola Electric",
+  "base": "Bengaluru",
+  "sector_focus": "Mobility, AI, deeptech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Bhoovarahan Thirumalai",
+  "role_background": "Strategy director, Aspire Systems; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Binny Bansal",
+  "role_background": "Co-founder, Flipkart; xto10x; founded OppDoor",
+  "base": "Bengaluru",
+  "sector_focus": "Tech, consumer",
+  "stage": "Seed to Growth",
+  "notable_investments": "Ather Energy, Unacademy, CureFit, Increff, Posha"
+ },
+ {
+  "angel_investor": "BVR Mohan Reddy",
+  "role_background": "Individual angel",
+  "base": "Hyderabad, Telangana",
+  "sector_focus": "Business software, industrial, AI",
+  "stage": "Seed / early",
+  "notable_investments": "TurboHire, Kritsnam, Gnani.ai, Thrillophilia"
+ },
+ {
+  "angel_investor": "Chandrasekar K B",
+  "role_background": "CEO & chairman, Jamcracker; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Chandrasekar Kandasamy",
+  "role_background": "Co-founder & managing partner, Stakeboat Capital; ex-Intel Capital, Carlyle; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Chandu Nair",
+  "role_background": "Entrepreneur advisor; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Sector-agnostic",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Damodar Avanoor",
+  "role_background": "Director, Chethana Formulations; TiE Kerala angel",
+  "base": "Kochi, Kerala",
+  "sector_focus": "Pharma, healthcare",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Damodaran V (Dan)",
+  "role_background": "Founder & CEO, Ampera DEI; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Debasis Patnaik",
+  "role_background": "Vice president, TiE Bhubaneswar; founder, The Crown",
+  "base": "Bhubaneswar, Odisha",
+  "sector_focus": "Sector-agnostic; local startups",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Deep Kalra",
+  "role_background": "Founder MakeMyTrip",
+  "base": "Gurugram",
+  "sector_focus": "Travel, consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Deepak Diwakar",
+  "role_background": "Individual angel",
+  "base": "Pune, Maharashtra",
+  "sector_focus": "SaaS, sales enablement, B2B tech",
+  "stage": "Seed / early",
+  "notable_investments": "~7 startups plus one board seat"
+ },
+ {
+  "angel_investor": "Deepak Reddy",
+  "role_background": "MD & CEO, Nelcast; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Deepinder Goyal",
+  "role_background": "Founder Zomato/Eternal; personally backs deeptech",
+  "base": "Gurugram",
+  "sector_focus": "Deeptech, aerospace, consumer",
+  "stage": "Seed to Series A",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Devesh Chawla",
+  "role_background": "Founder & CEO, Chatur Ideas",
+  "base": "Mumbai",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Dinesh Agarwal",
+  "role_background": "Founder IndiaMART",
+  "base": "Noida",
+  "sector_focus": "B2B commerce",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Divyank Turakhia",
+  "role_background": "Founder Media.net",
+  "base": "Dubai",
+  "sector_focus": "Ad-tech, tech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Elango P",
+  "role_background": "MD, Hindustan Oil Exploration Co; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Farid Ahsan",
+  "role_background": "Co-founder ShareChat",
+  "base": "Bengaluru",
+  "sector_focus": "Social, content",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Freeman Murray",
+  "role_background": "Long-time Kochi-linked tech angel",
+  "base": "Kochi, Kerala",
+  "sector_focus": "Software",
+  "stage": "Seed",
+  "notable_investments": "Innoz, Recruiterbox, HashCube, Beevolve"
+ },
+ {
+  "angel_investor": "Gagan Gupta",
+  "role_background": "Co-founder, Kyt Ventures",
+  "base": "Delhi",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Gaurav Agarwal",
+  "role_background": "Founder Rebel? – verify affiliation",
+  "base": "Delhi",
+  "sector_focus": "Consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Gaurav Munjal",
+  "role_background": "Co-founder Unacademy",
+  "base": "Bengaluru",
+  "sector_focus": "Edtech, consumer",
+  "stage": "Seed",
+  "notable_investments": "Ultrahuman, Pepper Content, BiteSpeed, Trinkerr"
+ },
+ {
+  "angel_investor": "Gaurav VK Singhvi",
+  "role_background": "Co-founder, We Founder Circle; managing partner, Avinya Ventures",
+  "base": "Delhi-NCR / Surat",
+  "sector_focus": "Consumer, EV, deeptech, fintech",
+  "stage": "Seed to early growth",
+  "notable_investments": "120+ startups incl. Zypp, BluSmart, Anveshan, Kazam"
+ },
+ {
+  "angel_investor": "Geemon Korah",
+  "role_background": "TiE Kerala nominee, Kerala Angel Network exec committee",
+  "base": "Kochi, Kerala",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ghazal Alagh",
+  "role_background": "Co-founder Mamaearth (Honasa)",
+  "base": "Gurugram",
+  "sector_focus": "D2C",
+  "stage": "Seed",
+  "notable_investments": "Skippi Ice Pops, Wakao Foods, DressFolk"
+ },
+ {
+  "angel_investor": "Girish Mathrubootham",
+  "role_background": "Founder, Freshworks; Together Fund",
+  "base": "Chennai",
+  "sector_focus": "SaaS, AI",
+  "stage": "Seed",
+  "notable_investments": "Whatfix, Yulu, Scripbox, PickYourTrail"
+ },
+ {
+  "angel_investor": "Gokul Rajaram",
+  "role_background": "Silicon Valley operator-investor (US-based), active in India",
+  "base": "San Francisco",
+  "sector_focus": "B2B SaaS, AI, consumer",
+  "stage": "Seed",
+  "notable_investments": "CRED, Cure.fit, Whatfix, Khatabook"
+ },
+ {
+  "angel_investor": "Gopal Srinivasan",
+  "role_background": "CMD, TVS Capital Funds; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Fintech, edtech, professional services",
+  "stage": "Early to growth",
+  "notable_investments": "~19 recent angel investments"
+ },
+ {
+  "angel_investor": "Govind Vasanadu",
+  "role_background": "Director, Lotus Roofings; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Haresh Chawla",
+  "role_background": "Partner, True North; ex-CEO Network18",
+  "base": "Mumbai",
+  "sector_focus": "Consumer, media, tech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Haresh Kishor",
+  "role_background": "MD, KG Foundations; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Hari Balasubramanian",
+  "role_background": "Angel investor",
+  "base": "Kolkata, West Bengal",
+  "sector_focus": "Agritech, AR, online learning, AI",
+  "stage": "Early / seed",
+  "notable_investments": "BharatAgri, Aurus Network Infotech, Brevistay"
+ },
+ {
+  "angel_investor": "Harikumar S",
+  "role_background": "MD & CEO, Origin Learning Solutions; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Harsh Jain",
+  "role_background": "Co-founder Dream11",
+  "base": "Mumbai",
+  "sector_focus": "Gaming, consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Harshil Mathur",
+  "role_background": "Co-founder & CEO, Razorpay",
+  "base": "Bengaluru",
+  "sector_focus": "Fintech, SaaS",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Hemachandran Loganathan",
+  "role_background": "Founder & CEO, Brand Avatar; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Hemalatha Ramaiah",
+  "role_background": "Director, Shop 4 Solutions; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Hiro Mashita",
+  "role_background": "Founder & director, M&S Partners",
+  "base": "Delhi",
+  "sector_focus": "Cross-border Japan–India",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Hitesh Oberoi",
+  "role_background": "MD & CEO, Info Edge",
+  "base": "Noida",
+  "sector_focus": "Consumer internet",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Jagannathan Krishnaswami",
+  "role_background": "Former head legal, L&T; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Jaspreet Singh",
+  "role_background": "Individual angel (Pune roots)",
+  "base": "Pune roots",
+  "sector_focus": "SaaS, data protection, enterprise tech",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Jatin Srivastava",
+  "role_background": "CA; mentor, Lucknow Angel Network",
+  "base": "Lucknow, Uttar Pradesh",
+  "sector_focus": "Sector-agnostic, finance and M&A",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Jawahar Vadivelu",
+  "role_background": "Chairman, Cameo Corporate Services & Navia Markets; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Jayanthan SP",
+  "role_background": "Founder, Temenos India; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Jitendra Gupta",
+  "role_background": "Founder Jupiter (ex-Citrus Pay)",
+  "base": "Bengaluru",
+  "sector_focus": "Fintech",
+  "stage": "Seed",
+  "notable_investments": "OTPless, Sipay"
+ },
+ {
+  "angel_investor": "Joshua Madan",
+  "role_background": "Co-founder & CEO, Covenant Consultants; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Jyotsna Kaur Habibullah",
+  "role_background": "Mentor, Lucknow Angel Network",
+  "base": "Lucknow, Uttar Pradesh",
+  "sector_focus": "Marketing, consumer, services",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kamal Kataria",
+  "role_background": "Member, Chandigarh Angels Network",
+  "base": "Chandigarh Tricity",
+  "sector_focus": "Sector-agnostic",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kamal Kothari",
+  "role_background": "Angel investor",
+  "base": "Jaipur, Rajasthan",
+  "sector_focus": "—",
+  "stage": "Early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kanwaljit Singh",
+  "role_background": "Founder Fireside Ventures",
+  "base": "Mumbai",
+  "sector_focus": "Consumer brands",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Karthik Reddy",
+  "role_background": "Co-founder & managing partner, Blume Ventures",
+  "base": "Mumbai",
+  "sector_focus": "Deeptech, B2B, consumer internet",
+  "stage": "Seed",
+  "notable_investments": "Unacademy, Purplle, Slice, Dunzo"
+ },
+ {
+  "angel_investor": "Karthikeyan G",
+  "role_background": "Founder, GKM Global Services; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Karthikeyan V M L",
+  "role_background": "Managing partner, Sivagurunathan Industries; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kashyap Deorah",
+  "role_background": "Founder HyperTrack",
+  "base": "Bengaluru",
+  "sector_focus": "Mobility, tech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kashyap Pandya",
+  "role_background": "Founder, Syncoro Ventures; past president, TiE Surat",
+  "base": "Surat, Gujarat",
+  "sector_focus": "AI, consumer, Tier-II",
+  "stage": "Idea / seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kavin Bharti Mittal",
+  "role_background": "Founder Hike",
+  "base": "Delhi",
+  "sector_focus": "Consumer tech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kayar Srinivasan Raghavan",
+  "role_background": "Non-executive director (London); Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kishore Ganji",
+  "role_background": "Angel investor (ranked in Shizune top-50, 2026)",
+  "base": "India",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kris Gopalakrishnan",
+  "role_background": "Infosys co-founder; Axilor",
+  "base": "Bengaluru",
+  "sector_focus": "Deeptech, health",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Krish Subramanian",
+  "role_background": "Co-founder & CEO, Chargebee",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "SaaS, fintech, consumer",
+  "stage": "Seed / early",
+  "notable_investments": "Rocketlane, Threado, Drivetrain, Bluecopa, Everstage"
+ },
+ {
+  "angel_investor": "Krishna Mehra",
+  "role_background": "Ex-Meta; angel investor",
+  "base": "Bengaluru / US",
+  "sector_focus": "SaaS, AI",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Krishna Ramanathan",
+  "role_background": "Founder partner, Fulcrum Venture India; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Krishnan Ganesh",
+  "role_background": "Serial entrepreneur; GrowthStory platform",
+  "base": "Bengaluru",
+  "sector_focus": "Consumer, edtech, health",
+  "stage": "Seed",
+  "notable_investments": "BigBasket, Portea"
+ },
+ {
+  "angel_investor": "Kritik Abiram Govindan",
+  "role_background": "Entrepreneur & angel investor; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "KRS Jamwal",
+  "role_background": "Executive director, Tata Industries",
+  "base": "Mumbai",
+  "sector_focus": "Consumer tech, health",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kumar Kandaswami",
+  "role_background": "Advisor & independent director; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kumar N",
+  "role_background": "Vice chairman, The Sanmar Group; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kumar Patodia",
+  "role_background": "Founder, Calcutta Angels Network; Neoleap Business Ventures",
+  "base": "Kolkata, West Bengal",
+  "sector_focus": "Sector-agnostic",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kunal Bahl",
+  "role_background": "Co-founder Snapdeal; Titan Capital",
+  "base": "Delhi",
+  "sector_focus": "Consumer, fintech",
+  "stage": "Pre-seed to Seed",
+  "notable_investments": "Ola, Urban Company, Mamaearth, Razorpay, OfBusiness"
+ },
+ {
+  "angel_investor": "Kunal Khattar",
+  "role_background": "Founder AdvantEdge Founders",
+  "base": "Delhi",
+  "sector_focus": "Consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kunal Mutha",
+  "role_background": "Founder & MD, Only Earth; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kunal Nandwani",
+  "role_background": "Co-founder & CEO, uTrade Solutions; Chandigarh Angels Network",
+  "base": "Chandigarh",
+  "sector_focus": "Fintech, blockchain, deeptech, enterprise",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Kunal Shah",
+  "role_background": "Founder, CRED (ex-FreeCharge). Among India's most prolific angels",
+  "base": "Bengaluru",
+  "sector_focus": "Fintech, consumer",
+  "stage": "Pre-seed to Series A",
+  "notable_investments": "Razorpay, Unacademy, Spinny, MPL"
+ },
+ {
+  "angel_investor": "Lakshmi Narayanan N",
+  "role_background": "Founding member & ex-vice chairman, Cognizant; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Deeptech/semiconductors, media",
+  "stage": "Seed / early",
+  "notable_investments": "Agnit Semiconductors, QpiAI, Vetinstant"
+ },
+ {
+  "angel_investor": "Lalit Keshre",
+  "role_background": "Co-founder & CEO Groww",
+  "base": "Bengaluru",
+  "sector_focus": "Fintech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Lokesh Krishnaswamy",
+  "role_background": "Global platform solutions manager, Google; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Madanlal Gundecha",
+  "role_background": "Entrepreneur; manufacturing, finance, real estate; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Mahalingam K",
+  "role_background": "Partner & director, TSM Group; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Mahavir Pratap Sharma",
+  "role_background": "Co-founder & chairman, RAIN (Rajasthan Angel Investor Network)",
+  "base": "Jaipur, Rajasthan",
+  "sector_focus": "Fintech, consumer brands, recycling, deeptech",
+  "stage": "Early / seed",
+  "notable_investments": "GetEpay, CoHoMa Coffee, QRL Biosciences, O'Hi, Regrip, WiJungle; 40+ investments since 2011"
+ },
+ {
+  "angel_investor": "Manav Goyal",
+  "role_background": "Former director, Adyar Gate Hotels; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Maninder Gulati",
+  "role_background": "Ex-OYO strategy head; ex-Lightspeed India",
+  "base": "Gurugram",
+  "sector_focus": "Consumer, fintech",
+  "stage": "Seed",
+  "notable_investments": "Peeko, Bachatt, Dodo Payments"
+ },
+ {
+  "angel_investor": "Manipal Dhariwal",
+  "role_background": "Co-founder, Netsmartz; Chandigarh Angels Network",
+  "base": "Chandigarh Tricity",
+  "sector_focus": "Sector-agnostic",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Manoj Kumar Jain",
+  "role_background": "MD, Shriram Life Insurance; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Manu Iyer",
+  "role_background": "Director, Bluehill.vc; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Manuj Goyal",
+  "role_background": "MD, Jewel Alliance Network (Pinkcity Group); RAIN board member",
+  "base": "Jaipur, Rajasthan",
+  "sector_focus": "Consumer, jewellery, sector-agnostic",
+  "stage": "Early / seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Mayank Pratap Singh",
+  "role_background": "Co-founder, Indore Startup Community",
+  "base": "Indore, Madhya Pradesh",
+  "sector_focus": "SaaS, tech services, talent marketplaces",
+  "stage": "Pre-seed / angel",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Meena Ganesh",
+  "role_background": "Co-founder Portea; GrowthStory (with Krishnan Ganesh)",
+  "base": "Bengaluru",
+  "sector_focus": "Healthtech, consumer & home services, edtech",
+  "stage": "Seed",
+  "notable_investments": "Portea, BigBasket, Housejoy"
+ },
+ {
+  "angel_investor": "Meera Reddy Y",
+  "role_background": "Founder, SKCL and SCANET; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Mehul Shah",
+  "role_background": "Co-founder, IVY Growth Associates; CA, Rasesh Shah & Co",
+  "base": "Surat, Gujarat",
+  "sector_focus": "Sector-agnostic",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Mehul Uday Nanavati",
+  "role_background": "Managing partner, Vivam Ventures; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Mekin Maheshwari",
+  "role_background": "Founder, Udhyam; ex-Flipkart CPO",
+  "base": "Bengaluru",
+  "sector_focus": "Social enterprise, consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Milind Borate",
+  "role_background": "Individual angel",
+  "base": "Pune, Maharashtra",
+  "sector_focus": "SaaS, deeptech, enterprise",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Miten Sampat",
+  "role_background": "Key executive, CRED; ex-Times Internet strategy chief",
+  "base": "Bengaluru",
+  "sector_focus": "Consumer tech, SaaS, deeptech, crypto",
+  "stage": "Seed",
+  "notable_investments": "Unacademy, MPL, Third Wave Coffee, Invideo, Truva"
+ },
+ {
+  "angel_investor": "Mitesh Nandlaskar",
+  "role_background": "Angel and private equity professional",
+  "base": "Mumbai",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed",
+  "notable_investments": "Relata, Machaxi, ParkMate"
+ },
+ {
+  "angel_investor": "Mithun Sacheti",
+  "role_background": "Founder, CaratLane; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Consumer, D2C",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Mohamed Sathak",
+  "role_background": "Co-founder, GoWatr; angel in 30+ startups; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Climate, water",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Mohammed Faizullah",
+  "role_background": "Founder, Cogent Innovations; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Mohan Karuppiah",
+  "role_background": "Angel investor",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Manufacturing, commerce, hardware, fintech",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Monish Darda",
+  "role_background": "Individual angel",
+  "base": "Pune, Maharashtra",
+  "sector_focus": "Enterprise SaaS, B2B tech",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Mridul Upreti",
+  "role_background": "Former joint MD, JLL India",
+  "base": "Mumbai",
+  "sector_focus": "Real estate, proptech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Mridula Ramesh",
+  "role_background": "Founder, Sundaram Climate Institute; ED, Sundaram Textiles; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Climate, water, waste",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Mukesh Bansal",
+  "role_background": "Founder Myntra, Cult.fit; Meraki Labs",
+  "base": "Bengaluru",
+  "sector_focus": "Health, consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Munir Thakor",
+  "role_background": "MD, technology solutions firm; Ahmedabad Angel Network member",
+  "base": "Ahmedabad, Gujarat",
+  "sector_focus": "Technology",
+  "stage": "Early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Munish Jauhar",
+  "role_background": "President, TiE Chandigarh (Inc42 Punjab investors list)",
+  "base": "Chandigarh",
+  "sector_focus": "Multi-sector",
+  "stage": "Early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Muralidharan V M",
+  "role_background": "COO, Bahwan CyberTek; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Murugan Narayananswamy",
+  "role_background": "CEO, Southern Health Foods; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Murugavel Janakiraman",
+  "role_background": "Founder, CMD & CEO, Matrimony.com; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "AI/ML, adtech, agritech, consumer internet",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Namita Thapar",
+  "role_background": "Emcure Pharma; Shark Tank India",
+  "base": "Pune",
+  "sector_focus": "Health, consumer",
+  "stage": "Seed",
+  "notable_investments": "Bummer, Skippi Ice Pops, Menstrupedia"
+ },
+ {
+  "angel_investor": "Nandan Nilekani",
+  "role_background": "Infosys co-founder; Fundamentum",
+  "base": "Bengaluru",
+  "sector_focus": "Tech, fintech",
+  "stage": "Series A to Growth",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Narasimhan Narayanan",
+  "role_background": "President, EssilorLuxottica South Asia; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Narayanan R",
+  "role_background": "Director & co-founder, Nett 10 Digital; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Nasly Mohammed",
+  "role_background": "Angel via Sparks Angel Network",
+  "base": "Kerala",
+  "sector_focus": "Tech",
+  "stage": "Seed",
+  "notable_investments": "Cheques ~$10K–$40K"
+ },
+ {
+  "angel_investor": "Naveen Tewari",
+  "role_background": "Founder & CEO, InMobi",
+  "base": "Bengaluru",
+  "sector_focus": "Adtech, consumer apps, mobility, AI",
+  "stage": "Seed",
+  "notable_investments": "Unacademy, Ather Energy, Khatabook"
+ },
+ {
+  "angel_investor": "Navneet Agarwal",
+  "role_background": "MD, RBA Exports; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Nikhil Kamath",
+  "role_background": "Co-founder Zerodha; Gruhas; WTFund",
+  "base": "Bengaluru",
+  "sector_focus": "Consumer, proptech",
+  "stage": "Seed to Growth",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Nikhil Kumar",
+  "role_background": "Mentor, Lucknow Angel Network",
+  "base": "Lucknow, Uttar Pradesh",
+  "sector_focus": "Tech services, apps, e-governance",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Nikhil Sharma",
+  "role_background": "Individual angel",
+  "base": "Indore, Madhya Pradesh",
+  "sector_focus": "Tech",
+  "stage": "Angel / seed",
+  "notable_investments": "Supersourcing angel round (₹1.5 Cr)"
+ },
+ {
+  "angel_investor": "Nimesh Kampani",
+  "role_background": "Founding partner, 108 Capital",
+  "base": "Mumbai",
+  "sector_focus": "Gaming, fintech, consumer",
+  "stage": "Seed",
+  "notable_investments": "KhiladiPro, Koinbasket"
+ },
+ {
+  "angel_investor": "Nishant Mungali",
+  "role_background": "Individual angel",
+  "base": "Pune, Maharashtra",
+  "sector_focus": "SaaS, B2B tech",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Nithin Kamath",
+  "role_background": "Co-founder Zerodha; Rainmatter",
+  "base": "Bengaluru",
+  "sector_focus": "Fintech, climate, health",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Nitin Gupta",
+  "role_background": "Founder, Uni Cards; ex-PayU Finance",
+  "base": "Bengaluru",
+  "sector_focus": "Fintech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Nitin Monga",
+  "role_background": "Member, Chandigarh Angels Network",
+  "base": "Chandigarh Tricity",
+  "sector_focus": "Sector-agnostic",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Nitish Mittersain",
+  "role_background": "Founder & CEO, Nazara Technologies",
+  "base": "Mumbai",
+  "sector_focus": "Gaming, esports, media",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Padma Chandrasekaran",
+  "role_background": "Angel investor; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Padmaja Ruparel",
+  "role_background": "Co-founder, Indian Angel Network; IAN Fund",
+  "base": "New Delhi",
+  "sector_focus": "Ecommerce, fintech, agritech, retail",
+  "stage": "Seed / early",
+  "notable_investments": "Farmersfz, Dhruva Space, 6Degree"
+ },
+ {
+  "angel_investor": "Pallav Nadhani",
+  "role_background": "Founder FusionCharts",
+  "base": "Bengaluru",
+  "sector_focus": "SaaS",
+  "stage": "Seed",
+  "notable_investments": "Yulu, Zluri, ShieldSquare"
+ },
+ {
+  "angel_investor": "Pankaj Daga",
+  "role_background": "Director, Meenakshi Packagings; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Parthiv Neotia",
+  "role_background": "Angel via Seeders syndicate and Neotec Hub",
+  "base": "Kolkata, West Bengal",
+  "sector_focus": "Early-stage tech and consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Paul Arvindh Pandian",
+  "role_background": "Senior counsel, Madras High Court; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Pavan Bakeri",
+  "role_background": "Director, Bakeri Engineering & Infrastructure; Ahmedabad Angel Network",
+  "base": "Ahmedabad, Gujarat",
+  "sector_focus": "Multi-sector",
+  "stage": "Early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Peyush Bansal",
+  "role_background": "Founder Lenskart; Shark Tank India",
+  "base": "Delhi",
+  "sector_focus": "Consumer",
+  "stage": "Seed",
+  "notable_investments": "Isak Fragrances, Vivalyf, Ariro, Sudathi"
+ },
+ {
+  "angel_investor": "Phani Priya Raju",
+  "role_background": "Individual angel",
+  "base": "Indore, Madhya Pradesh",
+  "sector_focus": "Tech, marketplaces",
+  "stage": "Seed / angel",
+  "notable_investments": "Supersourcing seed round (via LetsVenture)"
+ },
+ {
+  "angel_investor": "Phanindra Sama",
+  "role_background": "Co-founder, redBus",
+  "base": "Bengaluru",
+  "sector_focus": "Consumer, traveltech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Piyush Bhandari",
+  "role_background": "Co-founder & CEO, xponential digital; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "PK Gopalakrishnan",
+  "role_background": "Co-founder, Malabar Angel Network",
+  "base": "Kannur, Kerala",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Prabhakar Ram Venkataraman",
+  "role_background": "Founder & CEO, Newgen Imaging Systems; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Prabhu Rangarajan",
+  "role_background": "Angel investor",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Fintech, enterprise, media",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Prabhuram Duraiswami",
+  "role_background": "India head, CME Group; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Pradeep Cholayil",
+  "role_background": "CMD, Cholayil Pvt Ltd; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Pradeep Dhobale",
+  "role_background": "Chairman, Hyderabad Angels",
+  "base": "Hyderabad, Telangana",
+  "sector_focus": "Consumer, manufacturing, sector-agnostic",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Pradyumna Dalmia",
+  "role_background": "Co-founder, Calcutta Angels Network",
+  "base": "Kolkata, West Bengal",
+  "sector_focus": "Sector-agnostic",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Pranav Pai",
+  "role_background": "Founding partner, 3one4 Capital",
+  "base": "Bengaluru",
+  "sector_focus": "SaaS, fintech, deeptech",
+  "stage": "Seed",
+  "notable_investments": "Licious, Darwinbox, Open, Jupiter"
+ },
+ {
+  "angel_investor": "Prashanth Vishwanathan",
+  "role_background": "Founder, Scientia Partners; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Prateek Toshniwal",
+  "role_background": "Co-founder, IVY Growth Associates and Arigato Capital",
+  "base": "Surat, Gujarat",
+  "sector_focus": "Fintech, consumer, EV, cleantech",
+  "stage": "Seed / early",
+  "notable_investments": "Vedantu, Cashify, Zypp Electric, ReshaMandi; ~127 startups in total"
+ },
+ {
+  "angel_investor": "Premkumar Seshadri",
+  "role_background": "Chief mentor, Persayprem; ex-vice chairman HCL Infosystems; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Priyamvada Balaji",
+  "role_background": "Director, Lucas Indian Service; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Puneet Mittal",
+  "role_background": "CEO & co-founder, Pratham Software; RAIN member",
+  "base": "Jaipur, Rajasthan",
+  "sector_focus": "IT/SaaS, tech-agnostic",
+  "stage": "Early / seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rachit Poddar",
+  "role_background": "Co-founder, IVY Growth Associates; Rachit Group",
+  "base": "Surat, Gujarat",
+  "sector_focus": "Cleantech, edtech, agritech, Web3, EV, D2C",
+  "stage": "Seed / early",
+  "notable_investments": "100+ startups"
+ },
+ {
+  "angel_investor": "Radhika Gupta",
+  "role_background": "MD & CEO, Edelweiss Mutual Fund; Shark Tank India",
+  "base": "Mumbai",
+  "sector_focus": "Consumer, fintech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Raghav Kanoria",
+  "role_background": "Co-founder, Calcutta Angels Network",
+  "base": "Kolkata, West Bengal",
+  "sector_focus": "Technology (India, Europe, US)",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Raghu Rajagopal",
+  "role_background": "Head of India ops, Ambient Scientific; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rahul Chari",
+  "role_background": "Co-founder & CTO, PhonePe",
+  "base": "Bengaluru",
+  "sector_focus": "Fintech, deeptech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rahul Garg",
+  "role_background": "Founder Moglix",
+  "base": "Delhi",
+  "sector_focus": "B2B, industrial",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rahul Kayan",
+  "role_background": "Co-founder, Calcutta Angels Network",
+  "base": "Kolkata, West Bengal",
+  "sector_focus": "Sector-agnostic",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rahul Mammen Mappillai",
+  "role_background": "MD, MRF; angel via Kerala Angel Network",
+  "base": "Kerala",
+  "sector_focus": "Sector-agnostic",
+  "stage": "Early to growth",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rajan Anandan",
+  "role_background": "MD Peak XV (Surge); historically very active angel",
+  "base": "Bengaluru",
+  "sector_focus": "Tech",
+  "stage": "Seed",
+  "notable_investments": "Instamojo, Capillary, Unacademy, WebEngage, Smytten"
+ },
+ {
+  "angel_investor": "Rajaraman Santhanam",
+  "role_background": "Co-founder, Chargebee",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "SaaS, AI/ML, B2B analytics",
+  "stage": "Seed / early",
+  "notable_investments": "Everstage"
+ },
+ {
+  "angel_investor": "Rajat Gupta",
+  "role_background": "Former MD, McKinsey & Company",
+  "base": "Delhi / US",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rajeev Mantri",
+  "role_background": "Navam Capital",
+  "base": "Kolkata, West Bengal",
+  "sector_focus": "Deeptech, frontier science and technology",
+  "stage": "Seed to Series A",
+  "notable_investments": "Agnikul, GalaxEye, TechEagle, Aereo"
+ },
+ {
+  "angel_investor": "Rajeev Mecheri",
+  "role_background": "Co-founder, Twinit & Invicara; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rajendra Lora",
+  "role_background": "Co-founder, Warmup Ventures",
+  "base": "Jaipur, Rajasthan",
+  "sector_focus": "Tech-agnostic, deeptech",
+  "stage": "Pre-seed / seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rajesh Devaraj",
+  "role_background": "CEO, Uniform Craft; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rajesh Mane",
+  "role_background": "Angel investor (ranked in Shizune top-50, 2026)",
+  "base": "India",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rajesh P Surana",
+  "role_background": "Founder & CEO, MedCode Services; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rajesh Sawhney",
+  "role_background": "Founder, GSF Accelerator / InnerChef",
+  "base": "Mumbai",
+  "sector_focus": "Consumer tech",
+  "stage": "Seed",
+  "notable_investments": "Quizizz, Slintel, SIGN3, Arivihan"
+ },
+ {
+  "angel_investor": "Rajib Sekhar Sahoo",
+  "role_background": "President, TiE Bhubaneswar; co-founder, Bhubaneswar Angels fund",
+  "base": "Bhubaneswar, Odisha",
+  "sector_focus": "Sector-agnostic; local startups",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rajiv B Sampat",
+  "role_background": "MD, Samson Lighting; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rajiv Srivatsa",
+  "role_background": "Co-founder Urban Ladder",
+  "base": "Bengaluru",
+  "sector_focus": "Consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rajneesh Bhandari",
+  "role_background": "President, TiE Rajasthan; founder, Neuro-Equilibrium; RAIN member",
+  "base": "Jaipur, Rajasthan",
+  "sector_focus": "Medical diagnostics, engineering materials, telecom, deeptech",
+  "stage": "Early / seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ralph de Sousa",
+  "role_background": "Founder, de Souza Group; Goa Angel Network",
+  "base": "Goa",
+  "sector_focus": "Multi-sector",
+  "stage": "Early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ram Mohan",
+  "role_background": "Chief strategy officer, Identity Digital; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ramakant Sharma",
+  "role_background": "Co-founder, Livspace",
+  "base": "Bengaluru",
+  "sector_focus": "Consumer, home",
+  "stage": "Seed",
+  "notable_investments": "PharmEasy, Purplle, Material Depot"
+ },
+ {
+  "angel_investor": "Ramakrishnan Balasubramanian",
+  "role_background": "Owner, Synergistix (India); Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ramaraj R",
+  "role_background": "Senior advisor, Elevar Advisors; co-founder & ex-CEO Sify; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "AI/ML, agritech, apps",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ramesh Byrapaneni",
+  "role_background": "Managing director, Endiya Partners; TiE Amaravati founding member",
+  "base": "Andhra Pradesh / Hyderabad",
+  "sector_focus": "Deeptech, health, enterprise",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ramesh Loganathan",
+  "role_background": "Angel and ecosystem leader",
+  "base": "Hyderabad, Telangana",
+  "sector_focus": "Enterprise software, product startups",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ramesh Mangaleswaran",
+  "role_background": "Angel investor",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Apps, clean-tech, apparel",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ramkumar L",
+  "role_background": "Independent director, Shanthi Gears & Igarashi Motors; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ranganathan C",
+  "role_background": "Chairperson, CavinKare; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Raveendranath Kamath",
+  "role_background": "President, Kerala Angel Network; co-founder & CFO, Next Education",
+  "base": "Kochi, Kerala",
+  "sector_focus": "Edtech, multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ravi Garikipati",
+  "role_background": "Ex-Flipkart CTO; Davos Ventures",
+  "base": "Bengaluru",
+  "sector_focus": "Deeptech, AI",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ravi Ramalingam",
+  "role_background": "MD, KKR ENT Hospital & Research Institute; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Healthcare",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ravichandran Purushothaman",
+  "role_background": "President, Danfoss India; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Reddy GRK",
+  "role_background": "CMD, Marg Ltd; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Reji Joseph",
+  "role_background": "Investor / advisor; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Revant Bhate",
+  "role_background": "Co-founder & CEO, Mosaic Wellness",
+  "base": "Mumbai",
+  "sector_focus": "Consumer health, D2C",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ritesh Agarwal",
+  "role_background": "Founder, OYO",
+  "base": "Gurugram",
+  "sector_focus": "Consumer, hospitality",
+  "stage": "Seed",
+  "notable_investments": "Josh Talks, Vetic, Pepper Content, Agrowave"
+ },
+ {
+  "angel_investor": "Ritesh Malik",
+  "role_background": "Founder Innov8 / Plus",
+  "base": "Delhi",
+  "sector_focus": "Consumer, proptech",
+  "stage": "Seed",
+  "notable_investments": "Josh Talks, Kratikal, PeeSafe, Sheru"
+ },
+ {
+  "angel_investor": "Rohan Murty",
+  "role_background": "Founder Soroco",
+  "base": "Bengaluru",
+  "sector_focus": "SaaS, edtech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rohit Bansal",
+  "role_background": "Co-founder Snapdeal; Titan Capital",
+  "base": "Delhi",
+  "sector_focus": "Consumer, fintech",
+  "stage": "Pre-seed to Seed",
+  "notable_investments": "Mamaearth, Urban Company, Razorpay, Bira 91, Credgenics"
+ },
+ {
+  "angel_investor": "Rohit Chanana",
+  "role_background": "Angel investor (ranked in Shizune top-50, 2026)",
+  "base": "India",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rohit Chokhani",
+  "role_background": "MD, Easy Home Finance",
+  "base": "Mumbai",
+  "sector_focus": "Fintech, proptech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Rohit Kapoor",
+  "role_background": "CEO, food marketplace at Swiggy; ex-OYO",
+  "base": "Bengaluru",
+  "sector_focus": "Consumer, food",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Roman Saini",
+  "role_background": "Co-founder, Unacademy",
+  "base": "Bengaluru",
+  "sector_focus": "Edtech, consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Ronnie Screwvala",
+  "role_background": "upGrad; Unilazer",
+  "base": "Mumbai",
+  "sector_focus": "Edtech, media, consumer",
+  "stage": "Seed to Growth",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sachin Bansal",
+  "role_background": "Co-founder Flipkart; founder Navi",
+  "base": "Bengaluru",
+  "sector_focus": "Fintech",
+  "stage": "Seed to Growth",
+  "notable_investments": "Ather Energy, Inshorts"
+ },
+ {
+  "angel_investor": "Sagar Daryani",
+  "role_background": "Angel investor",
+  "base": "Kolkata, West Bengal",
+  "sector_focus": "Food/QSR, consumer, D2C",
+  "stage": "Seed / angel",
+  "notable_investments": "Wah! Puchka Wah! Litti (2025 round)"
+ },
+ {
+  "angel_investor": "Sahil Barua",
+  "role_background": "Co-founder Delhivery",
+  "base": "Gurugram",
+  "sector_focus": "Logistics",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sahil Makkar",
+  "role_background": "Chairman & CEO, Punjab Angels Network",
+  "base": "Mohali, Punjab",
+  "sector_focus": "Fintech, healthtech, edtech, climatetech, consumer",
+  "stage": "Early to growth",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Samar Singla",
+  "role_background": "Founder & CEO, Jugnoo; JungleWorks",
+  "base": "Chandigarh",
+  "sector_focus": "SaaS, consumer tech, mobility, marketplaces",
+  "stage": "Seed / early",
+  "notable_investments": "Angel in ~7-11 startups"
+ },
+ {
+  "angel_investor": "Sameer Mehta",
+  "role_background": "Chair, Atlas Family Office & Dr Mehta's Hospitals; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Consumer, healthcare",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sameer Nigam",
+  "role_background": "Co-founder & CEO, PhonePe",
+  "base": "Bengaluru",
+  "sector_focus": "Fintech, consumer",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sandeep Acharya",
+  "role_background": "Individual angel",
+  "base": "Mumbai",
+  "sector_focus": "Tech, SaaS",
+  "stage": "Seed / angel",
+  "notable_investments": "Supersourcing seed round"
+ },
+ {
+  "angel_investor": "Sandeep Tandon",
+  "role_background": "Co-founder Freecharge; Whiteboard Capital",
+  "base": "Mumbai",
+  "sector_focus": "Fintech, D2C, consumer, B2B marketplaces",
+  "stage": "Seed",
+  "notable_investments": "CRED, BigBasket, Zeno Health, Raise"
+ },
+ {
+  "angel_investor": "Sanjay A Wadhwa",
+  "role_background": "Managing partner, AP International; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sanjay Lulla",
+  "role_background": "Founder, S.M. Lulla Industries; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sanjay Mehta",
+  "role_background": "Founder 100X.VC",
+  "base": "Mumbai",
+  "sector_focus": "Tech",
+  "stage": "Pre-seed",
+  "notable_investments": "OYO, Box8, Onsurity; 160+ via 100X.VC"
+ },
+ {
+  "angel_investor": "Sanjay Vijayakumar",
+  "role_background": "Co-founder, MobME & Startup Village",
+  "base": "Thiruvananthapuram, Kerala",
+  "sector_focus": "Tech, edtech, mobile",
+  "stage": "Idea to seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sanjay Yadav",
+  "role_background": "RAIN board member; CEO, 100 Co-founders Lab",
+  "base": "Jaipur, Rajasthan",
+  "sector_focus": "Sector-agnostic",
+  "stage": "Early / seed",
+  "notable_investments": "Blue Box Media, Locus Transit, Kidswids"
+ },
+ {
+  "angel_investor": "Sanjeev Bikhchandani",
+  "role_background": "Founder Info Edge (Naukri)",
+  "base": "Noida",
+  "sector_focus": "Consumer internet",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sankar Kanagasabai",
+  "role_background": "MD, Shree Renga Polymers",
+  "base": "Karur, Tamil Nadu",
+  "sector_focus": "Agritech, impact, manufacturing",
+  "stage": "Seed / early",
+  "notable_investments": "Uzhavarbumi (co-led via Native Angels)"
+ },
+ {
+  "angel_investor": "Santhanakrishnan TR",
+  "role_background": "Founder & chairman, DataTracks (Singapore); Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Saravana Kumar",
+  "role_background": "Founder & CEO, Kovai.co (Document360)",
+  "base": "Coimbatore, Tamil Nadu",
+  "sector_focus": "B2B SaaS",
+  "stage": "Seed / early",
+  "notable_investments": "SuperOps.ai, Konnectify, Health Sensei"
+ },
+ {
+  "angel_investor": "Sasha Mirchandani",
+  "role_background": "Co-founder Mumbai Angels; founder Kae Capital",
+  "base": "Mumbai",
+  "sector_focus": "Consumer, fintech, SaaS, AI",
+  "stage": "Seed",
+  "notable_investments": "Porter, HealthKart, Tata 1mg, Zetwerk, Myntra"
+ },
+ {
+  "angel_investor": "Sateesh Andra",
+  "role_background": "Managing director, Endiya Partners; co-founded Andhra Angels & TiE Amaravati",
+  "base": "Andhra Pradesh / Hyderabad",
+  "sector_focus": "Deeptech, health, enterprise",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Satishkumar Anavangot",
+  "role_background": "Ex-MD & CEO, Henkel Adhesive Technologies India; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Shankar Krishnamoorthy",
+  "role_background": "Co-founder, Aspire Systems, Synergita; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Shankar V",
+  "role_background": "Director, Acsys Investments; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Shanti Mohan",
+  "role_background": "Co-founder & CEO, LetsVenture",
+  "base": "Bengaluru",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sharad Bansal",
+  "role_background": "Co-founder & CEO, Tinkerly; partner, Warmup Ventures",
+  "base": "Jaipur, Rajasthan",
+  "sector_focus": "Edtech, tech-agnostic",
+  "stage": "Pre-seed / seed",
+  "notable_investments": "ToppersNotes"
+ },
+ {
+  "angel_investor": "Sharad Sharma",
+  "role_background": "Co-founder iSPIRT",
+  "base": "Bengaluru",
+  "sector_focus": "Product tech",
+  "stage": "Seed",
+  "notable_investments": "Ezetap, Druva, Wishberry"
+ },
+ {
+  "angel_investor": "Sharad Todi",
+  "role_background": "Co-founder, IVY Growth Associates; Shard Finlease; Nuxagen Nutrition",
+  "base": "Surat, Gujarat",
+  "sector_focus": "Consumer, nutrition",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sharan Aggarwal",
+  "role_background": "CEO & co-founder, Delta3D",
+  "base": "Delhi",
+  "sector_focus": "Deeptech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sharath Kumar",
+  "role_background": "Founder & CEO, TLE Consulting; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Shashank Kumar",
+  "role_background": "Co-founder, Razorpay",
+  "base": "Bengaluru",
+  "sector_focus": "Fintech, SaaS",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Shashank ND",
+  "role_background": "Founder Practo",
+  "base": "Bengaluru",
+  "sector_focus": "Healthtech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Shilen Sugunan",
+  "role_background": "Co-founder & deal-flow lead, Malabar Angel Network",
+  "base": "Kannur, Kerala",
+  "sector_focus": "Sector-agnostic, healthcare, deeptech",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Shiraj Jacob",
+  "role_background": "Angel via Phoenix Angels",
+  "base": "Kerala",
+  "sector_focus": "Defence, renewables, water infra",
+  "stage": "Pre-seed",
+  "notable_investments": "Charge MOD (led ₹2.5 Cr pre-seed)"
+ },
+ {
+  "angel_investor": "Shivdas B. Menon",
+  "role_background": "MD, Sterling Group; past president TiE Kerala",
+  "base": "Kochi, Kerala",
+  "sector_focus": "Agri, food",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Shobana Anand",
+  "role_background": "Director, Redrock Offshore; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Shrinivas Dempo",
+  "role_background": "Chairman, Dempo group; Goa Angel Network",
+  "base": "Goa",
+  "sector_focus": "Multi-sector",
+  "stage": "Early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Shrishti Sahu",
+  "role_background": "Entrepreneur; ex-head of Facebook startup programs, South Asia",
+  "base": "India",
+  "sector_focus": "Consumer, media",
+  "stage": "Seed",
+  "notable_investments": "Mugafi, Thermoflyde"
+ },
+ {
+  "angel_investor": "Siddharth Ganeriwala",
+  "role_background": "CEO, Aura Integrated Solutions; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Siddharth Ladsariya",
+  "role_background": "Angel investor",
+  "base": "Mumbai",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Siddharth Marupeddi",
+  "role_background": "Founder, Telugu Angels (launched 2025 by AP CM)",
+  "base": "Andhra Pradesh",
+  "sector_focus": "Telugu founders, multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sidharth Pansari",
+  "role_background": "Angel via Primarc iVenture",
+  "base": "Kolkata, West Bengal",
+  "sector_focus": "Mobility, AR, edtech, construction tech",
+  "stage": "Angel / early",
+  "notable_investments": "DriversKart, DesignCafe, 121policy.com"
+ },
+ {
+  "angel_investor": "Sivadas Raghava",
+  "role_background": "Independent consultant; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sonali Thapar",
+  "role_background": "Director, Thapar Capital",
+  "base": "Delhi",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sreehari Sundaram",
+  "role_background": "Director, Pan Asia Group; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sreeram Srinivasan",
+  "role_background": "Executive director, Syrma SGS Technology; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sridhar Vembu",
+  "role_background": "Founder, Zoho",
+  "base": "Tenkasi / Chennai, Tamil Nadu",
+  "sector_focus": "Deeptech, robotics, SaaS",
+  "stage": "Strategic / early",
+  "notable_investments": "Genrobotics (with Zoho)"
+ },
+ {
+  "angel_investor": "Sriharsha Majety",
+  "role_background": "Co-founder & CEO Swiggy",
+  "base": "Bengaluru",
+  "sector_focus": "Consumer tech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Srikanth MC",
+  "role_background": "Director, Adyanth Management Consultancy; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Srini Koppolu",
+  "role_background": "Individual angel",
+  "base": "Hyderabad, Telangana",
+  "sector_focus": "Software, SaaS, consumer tech",
+  "stage": "Seed / early",
+  "notable_investments": "CustomFurnish, SkillPro, AlphaBeta; 10+ angel investments"
+ },
+ {
+  "angel_investor": "Srini Raju",
+  "role_background": "Co-founder, Peepul Capital; chairman, Sri City; TiE Amaravati founding member",
+  "base": "Sri City, Andhra Pradesh",
+  "sector_focus": "Multi-sector",
+  "stage": "Early to growth",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Srinivasan B",
+  "role_background": "MD, Vikatan Group; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Srinivasan H R",
+  "role_background": "Vice chairman & MD, Take Solutions; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Srinubabu Gedela",
+  "role_background": "Founder, OMICS group; Srikakulam native; said he backed 26 startups",
+  "base": "Visakhapatnam / Hyderabad",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed",
+  "notable_investments": "MeraEvents"
+ },
+ {
+  "angel_investor": "Sriram Sankaran",
+  "role_background": "MD, Synchron Groups; board, Native Angels Network",
+  "base": "Coimbatore, Tamil Nadu",
+  "sector_focus": "Agritech, sustainability, impact",
+  "stage": "Seed / early",
+  "notable_investments": "Uzhavarbumi (via Native Angels)"
+ },
+ {
+  "angel_investor": "Sriram Subramanya",
+  "role_background": "CEO, Integra Software Services; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sriram Vaidyanathan",
+  "role_background": "MD & CEO, Integrated Enterprises India; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Srish Agrawal",
+  "role_background": "Angel via Seeders syndicate",
+  "base": "Kolkata, West Bengal",
+  "sector_focus": "Early-stage tech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Subhash Babu K",
+  "role_background": "Co-founder, Malabar Angel Network",
+  "base": "Kannur, Kerala",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Subramanian Diagarajan",
+  "role_background": "Founder & director, MS2 Ventures; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sudhir Raja Ravindran",
+  "role_background": "Attorney, Altacit Global; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sudhir Rao",
+  "role_background": "Managing partner, IndusAge Partners; senior partner, Celesta Capital; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Suhail Sameer",
+  "role_background": "Ex-CEO, BharatPe",
+  "base": "Delhi",
+  "sector_focus": "Fintech",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sujeet Kumar",
+  "role_background": "Co-founder Udaan",
+  "base": "Bengaluru",
+  "sector_focus": "B2B commerce",
+  "stage": "Seed",
+  "notable_investments": "AITS, Furnishka, HireQuotient"
+ },
+ {
+  "angel_investor": "Sumit Jain",
+  "role_background": "Co-founder, CommonFloor",
+  "base": "Bengaluru",
+  "sector_focus": "Proptech, SaaS",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sundar Sethuraman",
+  "role_background": "CEO, Purple Drive Technologies; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sunil Kumar Singhvi",
+  "role_background": "Managing partner, South Handlooms & Singhvi Heritage; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "AI/ML, agritech, clean-tech, apparel",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Sunil Parekh",
+  "role_background": "Angel investor (Inc42 Gujarat ecosystem list)",
+  "base": "Gujarat",
+  "sector_focus": "Multi-sector",
+  "stage": "Early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Suresh Kalpathi",
+  "role_background": "Chairman & CEO, Kalpathi Investments (AGS); Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Suresh Krishn",
+  "role_background": "President, CREDAI Tamil Nadu; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Real estate, proptech",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Suresh Sambandam",
+  "role_background": "Founder & CEO, Kissflow; MudhalVC",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "SaaS, consumer, deeptech; Tamil Nadu founders",
+  "stage": "Idea / pre-seed",
+  "notable_investments": "Via MudhalVC (₹10 lakh–1 Cr cheques)"
+ },
+ {
+  "angel_investor": "Suyash Saraf",
+  "role_background": "Angel investor",
+  "base": "Kolkata, West Bengal",
+  "sector_focus": "D2C, consumer/beauty, QSR",
+  "stage": "Seed / angel",
+  "notable_investments": "Wah! Puchka Wah! Litti (co-investor, 2025)"
+ },
+ {
+  "angel_investor": "Swetha Kochar",
+  "role_background": "Associate partner, PKC Management Consulting; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "T.V. Mohandas Pai",
+  "role_background": "Aarin Capital; ex-Infosys",
+  "base": "Bengaluru",
+  "sector_focus": "Health, edtech",
+  "stage": "Seed",
+  "notable_investments": "Zoomcar, YourStory, Faircent"
+ },
+ {
+  "angel_investor": "Tej Narasa Reddy",
+  "role_background": "MD, Nutech Associates; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Tufail Khan",
+  "role_background": "Co-founder, CarWale",
+  "base": "Mumbai",
+  "sector_focus": "Auto, consumer internet",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Utsav Somani",
+  "role_background": "iSeed; ex-AngelList India",
+  "base": "India",
+  "sector_focus": "Tech",
+  "stage": "Pre-seed",
+  "notable_investments": "BharatPe, Testbook, Jupiter, Airmeet"
+ },
+ {
+  "angel_investor": "V. K. Mathews",
+  "role_background": "Founder & executive chairman, IBS Software",
+  "base": "Thiruvananthapuram, Kerala",
+  "sector_focus": "Tech, travel/logistics tech",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Vaibhav Domkundwar",
+  "role_background": "Founder Better Capital",
+  "base": "Mumbai",
+  "sector_focus": "Tech",
+  "stage": "Pre-seed",
+  "notable_investments": "Open, Slice, Rupeek, Khatabook, Teachmint, M2P Fintech"
+ },
+ {
+  "angel_investor": "Varun Alagh",
+  "role_background": "Co-founder Mamaearth (Honasa)",
+  "base": "Gurugram",
+  "sector_focus": "D2C",
+  "stage": "Seed",
+  "notable_investments": "Shiprocket, The Sleep Company, Wishlink"
+ },
+ {
+  "angel_investor": "VC Karthic",
+  "role_background": "Founder, Buzzworks",
+  "base": "Bengaluru",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Vellayan Subbiah",
+  "role_background": "Chairman, Tube Investments of India (Murugappa Group)",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "AI/ML, agritech, clean-tech, manufacturing tech",
+  "stage": "Early to growth",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Venkatesh Vijayaraghavan",
+  "role_background": "MD & CEO, TTK Prestige; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Vidit Aatrey",
+  "role_background": "Co-founder Meesho",
+  "base": "Bengaluru",
+  "sector_focus": "Commerce",
+  "stage": "Seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Vijay Shekhar Sharma",
+  "role_background": "Founder, Paytm",
+  "base": "Noida",
+  "sector_focus": "Fintech, consumer",
+  "stage": "Seed",
+  "notable_investments": "Ola Electric, Unacademy"
+ },
+ {
+  "angel_investor": "Vikash Goyal",
+  "role_background": "Director, Goyal Marble & Granite; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Vinay James Kynadi",
+  "role_background": "Angel via Sparks Angel Network",
+  "base": "Kozhikode, Kerala",
+  "sector_focus": "AI, deeptech, sector-agnostic",
+  "stage": "Seed to pre-Series A",
+  "notable_investments": "Limner, Evelabs, Muse Wearables, Greenikk"
+ },
+ {
+  "angel_investor": "Vineet Khurana",
+  "role_background": "VP, Chandigarh Angels Network; CEO, SACC India",
+  "base": "Chandigarh",
+  "sector_focus": "Edtech, deeptech, ~12 sectors",
+  "stage": "Seed / early",
+  "notable_investments": "Paymart (entry point, 2019)"
+ },
+ {
+  "angel_investor": "Vineet Mohan",
+  "role_background": "Angel (Konglo)",
+  "base": "Kochi, Kerala",
+  "sector_focus": "SaaS",
+  "stage": "Seed",
+  "notable_investments": "BuildNext, CareStack, Zoko"
+ },
+ {
+  "angel_investor": "Vineeta Singh",
+  "role_background": "Co-founder SUGAR Cosmetics; Shark Tank India",
+  "base": "Mumbai",
+  "sector_focus": "Beauty, consumer",
+  "stage": "Seed",
+  "notable_investments": "Ctruh, Artociti, Docterz"
+ },
+ {
+  "angel_investor": "Vinita Vijay",
+  "role_background": "Investment committee, Swishin Ventures",
+  "base": "Jaipur-linked",
+  "sector_focus": "Underrepresented founders, tech-agnostic",
+  "stage": "Pre-seed / seed",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Vinod Jose",
+  "role_background": "Kerala-origin angel (Konglo / Callapina); ~$9M across 30+ India-US startups",
+  "base": "Kerala / US",
+  "sector_focus": "SaaS, water/climate tech",
+  "stage": "Pre-seed to Series A",
+  "notable_investments": "Cheques $25K–$250K"
+ },
+ {
+  "angel_investor": "Vishal Mehta",
+  "role_background": "Founder, Infibeam Avenues",
+  "base": "Ahmedabad, Gujarat",
+  "sector_focus": "E-commerce, fintech/payments",
+  "stage": "—",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Vivek Raghunathan",
+  "role_background": "Co-founder & CTO, Success4 Solutions; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Yogesh Chaudhary",
+  "role_background": "Director, Jaipur Rugs; partner, Warmup Ventures; RAIN member",
+  "base": "Jaipur, Rajasthan",
+  "sector_focus": "Insurance, design software, consumer, D2C",
+  "stage": "Seed / early",
+  "notable_investments": "Square Insurance Brokers, Infurnia, Thevasa"
+ },
+ {
+  "angel_investor": "Yogeshwaran S",
+  "role_background": "Founder director, Matexnet; Member, The Chennai Angels",
+  "base": "Chennai, Tamil Nadu",
+  "sector_focus": "Multi-sector",
+  "stage": "Seed / early",
+  "notable_investments": "—"
+ },
+ {
+  "angel_investor": "Zishaan Hayath",
+  "role_background": "Founder, Toppr; Powai Lake Ventures",
+  "base": "Mumbai",
+  "sector_focus": "Edtech, consumer internet, B2B",
+  "stage": "Seed",
+  "notable_investments": "Ola, Housing.com, Shadowfax"
+ }
+]
