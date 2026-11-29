@@ -1,0 +1,3026 @@
+[
+ {
+  "investor": "Accel Atoms",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech, AI",
+  "base": "Bengaluru",
+  "notes": "Accel's pre-seed program."
+ },
+ {
+  "investor": "Antler India",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech, AI",
+  "base": "Bengaluru / Delhi",
+  "notes": "Global day-zero investor; India AI Residency program."
+ },
+ {
+  "investor": "Axilor Ventures",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Tech",
+  "base": "Bengaluru",
+  "notes": "Kris Gopalakrishnan & others."
+ },
+ {
+  "investor": "C-CAMP",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Life sciences",
+  "base": "Bengaluru",
+  "notes": "Biotech incubator."
+ },
+ {
+  "investor": "CIIE.CO / IIMA Ventures",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Ahmedabad",
+  "notes": "IIM Ahmedabad incubator + funds (Bharat Fund)."
+ },
+ {
+  "investor": "FITT (IIT Delhi)",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech",
+  "base": "Delhi",
+  "notes": "IIT Delhi incubator."
+ },
+ {
+  "investor": "Google for Startups Accelerator India",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Seed",
+  "sector_focus": "AI, tech",
+  "base": "Bengaluru",
+  "notes": "Equity-free program."
+ },
+ {
+  "investor": "IIT Madras Incubation Cell",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Deeptech",
+  "base": "Chennai",
+  "notes": "Major deeptech incubator (Agnikul, Ather)."
+ },
+ {
+  "investor": "KIIT-TBI",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Multi-sector",
+  "base": "Bhubaneswar",
+  "notes": "University TBI."
+ },
+ {
+  "investor": "Microsoft for Startups Founders Hub",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech",
+  "base": "Global",
+  "notes": "Equity-free credits & support."
+ },
+ {
+  "investor": "NASSCOM 10,000 Startups",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech",
+  "base": "India",
+  "notes": "Industry body program."
+ },
+ {
+  "investor": "NSRCEL (IIM Bangalore)",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Multi-sector",
+  "base": "Bengaluru",
+  "notes": "IIMB incubator."
+ },
+ {
+  "investor": "Peak XV Surge",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Tech",
+  "base": "Bengaluru / Singapore",
+  "notes": "Peak XV's early-stage program."
+ },
+ {
+  "investor": "SIIC (IIT Kanpur)",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech",
+  "base": "Kanpur",
+  "notes": "IIT Kanpur incubator."
+ },
+ {
+  "investor": "SINE (IIT Bombay)",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech, deeptech",
+  "base": "Mumbai",
+  "notes": "IIT Bombay incubator."
+ },
+ {
+  "investor": "Startup Oasis",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Multi-sector",
+  "base": "Jaipur",
+  "notes": "RIICO-backed incubator."
+ },
+ {
+  "investor": "T-Hub",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Tech",
+  "base": "Hyderabad",
+  "notes": "Telangana-backed innovation hub."
+ },
+ {
+  "investor": "Techstars",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech",
+  "base": "Global",
+  "notes": "Program presence in India."
+ },
+ {
+  "investor": "Upekkha",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "SaaS, AI",
+  "base": "Bengaluru",
+  "notes": "SaaS accelerator."
+ },
+ {
+  "investor": "Venture Center (NCL Pune)",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Science, deeptech",
+  "base": "Pune",
+  "notes": "CSIR-NCL incubator."
+ },
+ {
+  "investor": "Villgro",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Social impact, health",
+  "base": "Chennai",
+  "notes": "Impact incubator."
+ },
+ {
+  "investor": "Y Combinator",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech",
+  "base": "San Francisco",
+  "notes": "Backed Razorpay, Meesho, Groww."
+ },
+ {
+  "investor": "Zone Startups India",
+  "category": "Accelerator / incubator",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech, fintech",
+  "base": "Mumbai",
+  "notes": "BSE-linked accelerator."
+ },
+ {
+  "investor": "ah! Ventures",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "Angel network & investment banking."
+ },
+ {
+  "investor": "AngelList India",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Pre-seed to Series A",
+  "sector_focus": "Multi-sector",
+  "base": "India",
+  "notes": "Syndicates & rolling funds."
+ },
+ {
+  "investor": "Blume Founders Fund",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Seed",
+  "sector_focus": "Tech",
+  "base": "Mumbai",
+  "notes": "Blume's founder-angel fund."
+ },
+ {
+  "investor": "Calcutta Angels Network",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Kolkata",
+  "notes": "City network."
+ },
+ {
+  "investor": "Chennai Angels",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Multi-sector",
+  "base": "Chennai",
+  "notes": "Part of TiE Chennai network."
+ },
+ {
+  "investor": "Climate Angels Network",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Climate tech",
+  "base": "India",
+  "notes": "Angel network for climate."
+ },
+ {
+  "investor": "Dexter Angels",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Delhi",
+  "notes": "Network linked to Dexter Capital."
+ },
+ {
+  "investor": "Faad Network",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Delhi",
+  "notes": "Network + fund."
+ },
+ {
+  "investor": "Hyderabad Angels",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Hyderabad",
+  "notes": "City network."
+ },
+ {
+  "investor": "Indian Angel Network (IAN)",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Pre-seed to Series A",
+  "sector_focus": "Multi-sector",
+  "base": "Delhi",
+  "notes": "Also IAN Fund and IAN Alpha."
+ },
+ {
+  "investor": "Indian Angel Network US",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Seed",
+  "sector_focus": "Cross-border",
+  "base": "US",
+  "notes": "IAN's US arm."
+ },
+ {
+  "investor": "Inflection Point Ventures (IPV)",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Pre-seed to Series A",
+  "sector_focus": "Multi-sector",
+  "base": "Gurugram",
+  "notes": "Busiest VC by deal count in 2025 (YourStory); angel platform + fund."
+ },
+ {
+  "investor": "iSeed (Utsav Somani syndicate)",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech",
+  "base": "India",
+  "notes": "Syndicate led by ex-AngelList India head."
+ },
+ {
+  "investor": "Keiretsu Forum India",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Chennai / Mumbai",
+  "notes": "Global network chapters."
+ },
+ {
+  "investor": "Lead Angels",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Bengaluru",
+  "notes": "Angel network."
+ },
+ {
+  "investor": "LetsVenture",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Pre-seed to Series A",
+  "sector_focus": "Multi-sector",
+  "base": "Bengaluru",
+  "notes": "Online angel platform; also runs syndicates & funds."
+ },
+ {
+  "investor": "Mumbai Angels",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Pre-seed to Series A",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "One of India's oldest angel networks."
+ },
+ {
+  "investor": "Native Angels Network",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Chennai",
+  "notes": "Angel network."
+ },
+ {
+  "investor": "Rajasthan Angel Investor Network (RAIN)",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Jaipur",
+  "notes": "Regional network."
+ },
+ {
+  "investor": "Supermorpheus",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Seed",
+  "sector_focus": "Tech",
+  "base": "Bengaluru",
+  "notes": "Startup scaling platform with investing."
+ },
+ {
+  "investor": "TiE Angels (TiE Delhi-NCR & chapters)",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Delhi & chapters",
+  "notes": "TiE chapters' angel programs."
+ },
+ {
+  "investor": "Titan Capital Winners Fund",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Follow-on",
+  "base": "Gurugram",
+  "notes": "Titan's follow-on vehicle."
+ },
+ {
+  "investor": "Venture Catalysts (VCats)",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "Integrated incubator + angel network; +91 Ventures fund."
+ },
+ {
+  "investor": "We Founder Circle",
+  "category": "Angel network / syndicate",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Delhi / Bengaluru",
+  "notes": "Founder-led network."
+ },
+ {
+  "investor": "Amazon Smbhav Venture Fund",
+  "category": "Corporate VC",
+  "stage_focus": "Series A to C",
+  "sector_focus": "SMB digitisation, agri, health",
+  "base": "India",
+  "notes": "$250M Amazon fund."
+ },
+ {
+  "investor": "Bajaj Finserv (strategic)",
+  "category": "Corporate VC",
+  "stage_focus": "Strategic",
+  "sector_focus": "Fintech",
+  "base": "Pune",
+  "notes": "Strategic fintech investments."
+ },
+ {
+  "investor": "Bharti Enterprises / Airtel Startup Accelerator",
+  "category": "Corporate VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Telecom-adjacent tech, AI",
+  "base": "Delhi",
+  "notes": "Airtel accelerator program with minority stakes."
+ },
+ {
+  "investor": "Cisco Investments",
+  "category": "Corporate VC",
+  "stage_focus": "Series A to C",
+  "sector_focus": "Enterprise, networking, security",
+  "base": "Global",
+  "notes": "India deals in enterprise tech."
+ },
+ {
+  "investor": "Dr. Reddy's (strategic)",
+  "category": "Corporate VC",
+  "stage_focus": "Strategic",
+  "sector_focus": "Healthtech, pharma",
+  "base": "Hyderabad",
+  "notes": "Health innovation partnerships."
+ },
+ {
+  "investor": "Emami Capital",
+  "category": "Corporate VC",
+  "stage_focus": "Strategic",
+  "sector_focus": "Consumer, personal care",
+  "base": "Kolkata",
+  "notes": "Strategic D2C stakes."
+ },
+ {
+  "investor": "Flipkart Ventures",
+  "category": "Corporate VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Consumer tech, commerce",
+  "base": "Bengaluru",
+  "notes": "Flipkart's early-stage fund."
+ },
+ {
+  "investor": "Google (India Digitization Fund)",
+  "category": "Corporate VC",
+  "stage_focus": "Strategic",
+  "sector_focus": "Consumer internet, fintech, AI",
+  "base": "Bengaluru / Global",
+  "notes": "$10B commitment; invested in Jio, Airtel, Glance, Pine Labs."
+ },
+ {
+  "investor": "Hindustan Unilever / Unilever Ventures",
+  "category": "Corporate VC",
+  "stage_focus": "Series A to Growth",
+  "sector_focus": "Consumer, beauty, wellness",
+  "base": "Mumbai / London",
+  "notes": "Unilever CVC active in Indian D2C."
+ },
+ {
+  "investor": "Infosys Innovation Fund",
+  "category": "Corporate VC",
+  "stage_focus": "Series A to C",
+  "sector_focus": "Enterprise AI, SaaS",
+  "base": "Bengaluru",
+  "notes": "Infosys strategic fund."
+ },
+ {
+  "investor": "Intel Capital",
+  "category": "Corporate VC",
+  "stage_focus": "Series A to C",
+  "sector_focus": "Semiconductors, AI, enterprise",
+  "base": "Global",
+  "notes": "India deals in deeptech."
+ },
+ {
+  "investor": "ITC (strategic)",
+  "category": "Corporate VC",
+  "stage_focus": "Strategic",
+  "sector_focus": "Consumer, D2C",
+  "base": "Kolkata",
+  "notes": "Stakes in Mother Sparsh, Yoga Bar."
+ },
+ {
+  "investor": "JSW Ventures",
+  "category": "Corporate VC",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "Fintech, B2B, deeptech",
+  "base": "Mumbai",
+  "notes": "JSW Group-sponsored VC."
+ },
+ {
+  "investor": "Mahindra Group (Mahindra Partners)",
+  "category": "Corporate VC",
+  "stage_focus": "Strategic",
+  "sector_focus": "Mobility, agri, fintech",
+  "base": "Mumbai",
+  "notes": "Strategic and incubation investments."
+ },
+ {
+  "investor": "Mankind Pharma (strategic)",
+  "category": "Corporate VC",
+  "stage_focus": "Strategic",
+  "sector_focus": "Healthcare, consumer health",
+  "base": "Delhi",
+  "notes": "Strategic health/consumer stakes."
+ },
+ {
+  "investor": "Marico (strategic)",
+  "category": "Corporate VC",
+  "stage_focus": "Strategic",
+  "sector_focus": "Consumer",
+  "base": "Mumbai",
+  "notes": "Strategic acquisitions in D2C (Beardo, Plix)."
+ },
+ {
+  "investor": "Microsoft M12",
+  "category": "Corporate VC",
+  "stage_focus": "Series A to C",
+  "sector_focus": "Enterprise software, AI",
+  "base": "Global",
+  "notes": "Microsoft CVC."
+ },
+ {
+  "investor": "Nykaa (strategic)",
+  "category": "Corporate VC",
+  "stage_focus": "Strategic",
+  "sector_focus": "Beauty, D2C",
+  "base": "Mumbai",
+  "notes": "Acquisitions of D2C brands."
+ },
+ {
+  "investor": "PhonePe / Walmart (strategic)",
+  "category": "Corporate VC",
+  "stage_focus": "Strategic",
+  "sector_focus": "Fintech, commerce",
+  "base": "Bengaluru",
+  "notes": "Strategic and M&A activity."
+ },
+ {
+  "investor": "Prosus (Naspers)",
+  "category": "Corporate VC",
+  "stage_focus": "Growth / late",
+  "sector_focus": "Edtech, fintech, food, commerce",
+  "base": "Amsterdam",
+  "notes": "Swiggy, PayU, Meesho."
+ },
+ {
+  "investor": "Qualcomm Ventures",
+  "category": "Corporate VC",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Deeptech, IoT, consumer",
+  "base": "Bengaluru / Global",
+  "notes": "Long-standing India practice."
+ },
+ {
+  "investor": "Rainmatter (Zerodha)",
+  "category": "Corporate VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Fintech, climate, health, media",
+  "base": "Bengaluru",
+  "notes": "Nithin Kamath. Among most active investors in 2025–26."
+ },
+ {
+  "investor": "Reliance Industries / Jio Platforms",
+  "category": "Corporate VC",
+  "stage_focus": "Strategic / M&A",
+  "sector_focus": "Telecom, AI, retail, media",
+  "base": "Mumbai",
+  "notes": "Strategic investments and acquisitions (Haptik, Embibe, etc.)."
+ },
+ {
+  "investor": "Samsung Ventures",
+  "category": "Corporate VC",
+  "stage_focus": "Series A to C",
+  "sector_focus": "Deeptech, AI, semiconductors",
+  "base": "Global",
+  "notes": "India investments incl. consumer/enterprise tech."
+ },
+ {
+  "investor": "Tata 1mg / Apollo HealthCo (strategic)",
+  "category": "Corporate VC",
+  "stage_focus": "Strategic",
+  "sector_focus": "Healthtech",
+  "base": "Delhi / Chennai",
+  "notes": "Hospital/pharmacy groups acquiring health startups."
+ },
+ {
+  "investor": "Tata Digital / Tata Group",
+  "category": "Corporate VC",
+  "stage_focus": "Strategic / M&A",
+  "sector_focus": "Consumer, health, fintech",
+  "base": "Mumbai",
+  "notes": "BigBasket, 1mg, CureFit."
+ },
+ {
+  "investor": "Times Internet / Brand Capital",
+  "category": "Corporate VC",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Media, consumer, fintech",
+  "base": "Noida / Mumbai",
+  "notes": "Times group; Brand Capital does media-for-equity."
+ },
+ {
+  "investor": "Wipro Ventures",
+  "category": "Corporate VC",
+  "stage_focus": "Series A to C",
+  "sector_focus": "Enterprise software, cyber, AI",
+  "base": "Bengaluru / Global",
+  "notes": "Wipro's CVC."
+ },
+ {
+  "investor": "Zomato / Eternal (strategic)",
+  "category": "Corporate VC",
+  "stage_focus": "Strategic",
+  "sector_focus": "Food, commerce",
+  "base": "Gurugram",
+  "notes": "Strategic stakes and M&A (Blinkit)."
+ },
+ {
+  "investor": "Alpha Wave Global",
+  "category": "Crossover / hedge / growth fund",
+  "stage_focus": "Growth",
+  "sector_focus": "Tech",
+  "base": "New York / Abu Dhabi",
+  "notes": "Formerly Falcon Edge; Alpha Wave Incubation."
+ },
+ {
+  "investor": "Coatue",
+  "category": "Crossover / hedge / growth fund",
+  "stage_focus": "Growth",
+  "sector_focus": "Tech",
+  "base": "New York",
+  "notes": "Selective India deals."
+ },
+ {
+  "investor": "Dragoneer",
+  "category": "Crossover / hedge / growth fund",
+  "stage_focus": "Growth",
+  "sector_focus": "Tech",
+  "base": "San Francisco",
+  "notes": "Selective Indian growth-stage participation."
+ },
+ {
+  "investor": "DST Global",
+  "category": "Crossover / hedge / growth fund",
+  "stage_focus": "Growth",
+  "sector_focus": "Consumer internet",
+  "base": "Global",
+  "notes": "Flipkart, Ola, Swiggy (historic)."
+ },
+ {
+  "investor": "Fidelity (FMR)",
+  "category": "Crossover / hedge / growth fund",
+  "stage_focus": "Late / pre-IPO",
+  "sector_focus": "Tech",
+  "base": "Boston",
+  "notes": "Indian late-stage deals."
+ },
+ {
+  "investor": "SoftBank Vision Fund",
+  "category": "Crossover / hedge / growth fund",
+  "stage_focus": "Growth / late",
+  "sector_focus": "Tech",
+  "base": "Tokyo",
+  "notes": "Paytm, OYO, Meesho, Swiggy."
+ },
+ {
+  "investor": "Steadview Capital",
+  "category": "Crossover / hedge / growth fund",
+  "stage_focus": "Growth",
+  "sector_focus": "Consumer internet, fintech",
+  "base": "Hong Kong",
+  "notes": "Ola, Zomato."
+ },
+ {
+  "investor": "T. Rowe Price",
+  "category": "Crossover / hedge / growth fund",
+  "stage_focus": "Late / pre-IPO",
+  "sector_focus": "Tech",
+  "base": "Baltimore",
+  "notes": "Late-stage participation."
+ },
+ {
+  "investor": "Tiger Global",
+  "category": "Crossover / hedge / growth fund",
+  "stage_focus": "Series B to late",
+  "sector_focus": "Tech",
+  "base": "New York",
+  "notes": "Very active 2020–22; selective since."
+ },
+ {
+  "investor": "Valiant Capital",
+  "category": "Crossover / hedge / growth fund",
+  "stage_focus": "Growth",
+  "sector_focus": "Tech",
+  "base": "US",
+  "notes": "Indian growth participation."
+ },
+ {
+  "investor": "Asian Development Bank (ADB / ADB Ventures)",
+  "category": "DFI / multilateral",
+  "stage_focus": "Seed to growth",
+  "sector_focus": "Climate, fintech",
+  "base": "Manila",
+  "notes": "ADB Ventures for climate tech."
+ },
+ {
+  "investor": "British International Investment (BII)",
+  "category": "DFI / multilateral",
+  "stage_focus": "Growth / fund LP",
+  "sector_focus": "Climate, fintech, health",
+  "base": "Mumbai / London",
+  "notes": "UK DFI."
+ },
+ {
+  "investor": "DEG (KfW)",
+  "category": "DFI / multilateral",
+  "stage_focus": "Growth",
+  "sector_focus": "Multi-sector",
+  "base": "Cologne",
+  "notes": "German DFI."
+ },
+ {
+  "investor": "FMO",
+  "category": "DFI / multilateral",
+  "stage_focus": "Growth / fund LP",
+  "sector_focus": "Financial inclusion, energy",
+  "base": "The Hague",
+  "notes": "Dutch DFI."
+ },
+ {
+  "investor": "International Finance Corporation (IFC)",
+  "category": "DFI / multilateral",
+  "stage_focus": "Growth / fund LP",
+  "sector_focus": "Multi-sector",
+  "base": "Delhi / Washington",
+  "notes": "Direct equity + anchors India VC/debt funds."
+ },
+ {
+  "investor": "JICA / JBIC",
+  "category": "DFI / multilateral",
+  "stage_focus": "Fund LP",
+  "sector_focus": "Infra, tech",
+  "base": "Tokyo",
+  "notes": "Japanese DFIs."
+ },
+ {
+  "investor": "Norfund",
+  "category": "DFI / multilateral",
+  "stage_focus": "Growth",
+  "sector_focus": "Clean energy",
+  "base": "Oslo",
+  "notes": "Norwegian DFI."
+ },
+ {
+  "investor": "Proparco",
+  "category": "DFI / multilateral",
+  "stage_focus": "Growth / fund LP",
+  "sector_focus": "Multi-sector",
+  "base": "Paris",
+  "notes": "French DFI."
+ },
+ {
+  "investor": "Swedfund",
+  "category": "DFI / multilateral",
+  "stage_focus": "Fund LP",
+  "sector_focus": "Multi-sector",
+  "base": "Stockholm",
+  "notes": "Swedish DFI."
+ },
+ {
+  "investor": "US International Development Finance Corp (DFC)",
+  "category": "DFI / multilateral",
+  "stage_focus": "Debt / equity",
+  "sector_focus": "Multi-sector",
+  "base": "Washington",
+  "notes": "US DFI."
+ },
+ {
+  "investor": "Aarin Capital",
+  "category": "Family office",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Health, edtech, tech",
+  "base": "Bengaluru",
+  "notes": "T.V. Mohandas Pai & Ranjan Pai."
+ },
+ {
+  "investor": "Burman Family Office",
+  "category": "Family office",
+  "stage_focus": "Growth",
+  "sector_focus": "Consumer, health",
+  "base": "Delhi",
+  "notes": "Dabur promoters."
+ },
+ {
+  "investor": "Catamaran Ventures",
+  "category": "Family office",
+  "stage_focus": "Series A to Growth",
+  "sector_focus": "Tech, consumer",
+  "base": "Bengaluru",
+  "notes": "N.R. Narayana Murthy family."
+ },
+ {
+  "investor": "Gruhas",
+  "category": "Family office",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "Proptech, consumer, deeptech",
+  "base": "Bengaluru",
+  "notes": "Nikhil Kamath & Abhijeet Pai. Includes Gruhas Proptech fund."
+ },
+ {
+  "investor": "Hero Enterprise / Hero Ventures",
+  "category": "Family office",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Mobility, fintech, health",
+  "base": "Delhi",
+  "notes": "Sunil Kant Munjal family."
+ },
+ {
+  "investor": "Premji Invest",
+  "category": "Family office",
+  "stage_focus": "Series B to Growth / public",
+  "sector_focus": "Tech, consumer, health, fintech",
+  "base": "Bengaluru",
+  "notes": "Azim Premji's investment arm. Lenskart, Myntra, FabIndia."
+ },
+ {
+  "investor": "RNT Associates",
+  "category": "Family office",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "Consumer, tech",
+  "base": "Mumbai",
+  "notes": "Investment vehicle set up by the late Ratan Tata with UC-RNT Fund."
+ },
+ {
+  "investor": "Sharrp Ventures",
+  "category": "Family office",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Consumer, D2C",
+  "base": "Mumbai",
+  "notes": "Harsh Mariwala (Marico) family office."
+ },
+ {
+  "investor": "Unilazer Ventures",
+  "category": "Family office",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Consumer, edtech, media",
+  "base": "Mumbai",
+  "notes": "Ronnie Screwvala."
+ },
+ {
+  "investor": "Atal Innovation Mission (NITI Aayog)",
+  "category": "Government / public fund",
+  "stage_focus": "Grant / incubation",
+  "sector_focus": "Multi-sector",
+  "base": "Delhi",
+  "notes": "Atal Incubation Centres."
+ },
+ {
+  "investor": "BIRAC (DBT)",
+  "category": "Government / public fund",
+  "stage_focus": "Grant / seed",
+  "sector_focus": "Biotech, medtech",
+  "base": "Delhi",
+  "notes": "BIG grants, SEED/LEAP funds."
+ },
+ {
+  "investor": "DST NIDHI",
+  "category": "Government / public fund",
+  "stage_focus": "Grant / seed",
+  "sector_focus": "Tech, deeptech",
+  "base": "Delhi",
+  "notes": "NIDHI-PRAYAS, Seed Support via TBIs."
+ },
+ {
+  "investor": "Gujarat Venture Finance Ltd (GVFL)",
+  "category": "Government / public fund",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Multi-sector",
+  "base": "Ahmedabad",
+  "notes": "Pioneering state-backed VC."
+ },
+ {
+  "investor": "iDEX (Ministry of Defence)",
+  "category": "Government / public fund",
+  "stage_focus": "Grant",
+  "sector_focus": "Defence tech",
+  "base": "Delhi",
+  "notes": "Innovations for Defence Excellence."
+ },
+ {
+  "investor": "IN-SPACe Seed Fund / Space VC fund",
+  "category": "Government / public fund",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Spacetech",
+  "base": "Ahmedabad",
+  "notes": "₹1,000 Cr space VC fund announced 2024."
+ },
+ {
+  "investor": "Karnataka KITVEN Fund",
+  "category": "Government / public fund",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Tech, biotech",
+  "base": "Bengaluru",
+  "notes": "State-backed VC."
+ },
+ {
+  "investor": "Kerala Startup Mission (KSUM) Fund",
+  "category": "Government / public fund",
+  "stage_focus": "Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Thiruvananthapuram",
+  "notes": "State fund & grants."
+ },
+ {
+  "investor": "MeitY Startup Hub / SAMRIDH",
+  "category": "Government / public fund",
+  "stage_focus": "Seed / acceleration",
+  "sector_focus": "IT, software products",
+  "base": "Delhi",
+  "notes": "Matching funding via accelerators."
+ },
+ {
+  "investor": "NABVENTURES (NABARD)",
+  "category": "Government / public fund",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Agri, rural tech",
+  "base": "Mumbai",
+  "notes": "NABARD's VC arm."
+ },
+ {
+  "investor": "Odisha Startup Fund",
+  "category": "Government / public fund",
+  "stage_focus": "Fund of funds",
+  "sector_focus": "Multi-sector",
+  "base": "Bhubaneswar",
+  "notes": "State FoF."
+ },
+ {
+  "investor": "Research, Development & Innovation (RDI) Scheme",
+  "category": "Government / public fund",
+  "stage_focus": "Long-term financing",
+  "sector_focus": "Deeptech, R&D",
+  "base": "Delhi",
+  "notes": "₹1 lakh crore corpus approved 2025 for private-sector R&D."
+ },
+ {
+  "investor": "SIDBI Fund of Funds for Startups (FFS)",
+  "category": "Government / public fund",
+  "stage_focus": "Fund of funds",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "₹10,000 Cr FFS; anchors AIFs. Budget 2025 announced additional ₹10,000 Cr FoF."
+ },
+ {
+  "investor": "SIDBI Venture Capital Ltd (SVCL)",
+  "category": "Government / public fund",
+  "stage_focus": "Fund manager",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "SIDBI's VC subsidiary."
+ },
+ {
+  "investor": "Startup India Seed Fund Scheme (DPIIT)",
+  "category": "Government / public fund",
+  "stage_focus": "Pre-seed / seed",
+  "sector_focus": "Multi-sector",
+  "base": "Delhi",
+  "notes": "Grants & seed via incubators."
+ },
+ {
+  "investor": "Tamil Nadu TANSEED / StartupTN",
+  "category": "Government / public fund",
+  "stage_focus": "Seed",
+  "sector_focus": "Multi-sector",
+  "base": "Chennai",
+  "notes": "State seed grants."
+ },
+ {
+  "investor": "Technology Development Board (TDB)",
+  "category": "Government / public fund",
+  "stage_focus": "Loan / equity",
+  "sector_focus": "Tech commercialization",
+  "base": "Delhi",
+  "notes": "DST statutory body."
+ },
+ {
+  "investor": "Telangana T-Fund / T-Hub",
+  "category": "Government / public fund",
+  "stage_focus": "Seed",
+  "sector_focus": "Tech",
+  "base": "Hyderabad",
+  "notes": "State-backed fund & incubator."
+ },
+ {
+  "investor": "Uttar Pradesh Startup Fund",
+  "category": "Government / public fund",
+  "stage_focus": "Fund of funds",
+  "sector_focus": "Multi-sector",
+  "base": "Lucknow",
+  "notes": "State FoF via SIDBI."
+ },
+ {
+  "investor": "Aavishkaar Capital",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Agri, financial inclusion, health",
+  "base": "Mumbai",
+  "notes": "Pioneering impact VC."
+ },
+ {
+  "investor": "Accion Venture Lab",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Inclusive fintech",
+  "base": "US / India",
+  "notes": "Accion's seed arm."
+ },
+ {
+  "investor": "Acumen India",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Agri, energy, health",
+  "base": "Mumbai",
+  "notes": "Patient capital."
+ },
+ {
+  "investor": "Bill & Melinda Gates Foundation",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Strategic",
+  "sector_focus": "Health, agri, financial inclusion",
+  "base": "Delhi / US",
+  "notes": "Program-related investments."
+ },
+ {
+  "investor": "Caspian Impact Investments",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Debt / equity",
+  "sector_focus": "Financial inclusion, agri, SME",
+  "base": "Hyderabad",
+  "notes": "Impact debt and equity."
+ },
+ {
+  "investor": "Elevar Equity",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "Fintech, Bharat services",
+  "base": "Bengaluru / US",
+  "notes": "Inclusive businesses."
+ },
+ {
+  "investor": "Gray Matters Capital",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Seed",
+  "sector_focus": "Edtech, women",
+  "base": "Atlanta / India",
+  "notes": "Impact fund."
+ },
+ {
+  "investor": "Insitor Partners",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Bharat impact sectors",
+  "base": "Singapore / India",
+  "notes": "Impact fund."
+ },
+ {
+  "investor": "Lok Capital",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Series A to C",
+  "sector_focus": "Financial inclusion, health, edu",
+  "base": "Delhi",
+  "notes": "Impact VC."
+ },
+ {
+  "investor": "Menterra Venture Advisors",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Agri, health, edu",
+  "base": "Bengaluru",
+  "notes": "Social venture fund."
+ },
+ {
+  "investor": "Michael & Susan Dell Foundation (MSDF)",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "Fintech, edtech, health",
+  "base": "Bengaluru / US",
+  "notes": "Equity impact investing in India."
+ },
+ {
+  "investor": "Omidyar Network",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Series A to C",
+  "sector_focus": "Fintech, edtech, digital public goods",
+  "base": "US",
+  "notes": "Historic India portfolio (ON India spun off as independent entities, 2024)."
+ },
+ {
+  "investor": "SAHA Fund",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Women-led startups",
+  "base": "Mumbai",
+  "notes": "SEBI-registered women-focused fund."
+ },
+ {
+  "investor": "Unitus Ventures",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Bharat-focused tech",
+  "base": "Bengaluru",
+  "notes": "Impact-led early stage."
+ },
+ {
+  "investor": "Upaya Social Ventures",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Seed",
+  "sector_focus": "Job-creation enterprises",
+  "base": "Seattle / India",
+  "notes": "Impact accelerator/fund."
+ },
+ {
+  "investor": "Village Capital",
+  "category": "Impact investor / foundation",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Impact",
+  "base": "US / India",
+  "notes": "Peer-selected accelerator & fund."
+ },
+ {
+  "investor": "Aakrit Vaish",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "AI",
+  "base": "Bengaluru",
+  "notes": "Co-founder Haptik; Activate."
+ },
+ {
+  "investor": "Abhiraj Bhal",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer services",
+  "base": "Gurugram",
+  "notes": "Co-founder Urban Company."
+ },
+ {
+  "investor": "Abhishek Goyal",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "SaaS",
+  "base": "Bengaluru",
+  "notes": "Co-founder Tracxn."
+ },
+ {
+  "investor": "Ajeet Khurana",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Crypto, fintech",
+  "base": "Mumbai",
+  "notes": "Angel & mentor."
+ },
+ {
+  "investor": "Alok Mittal",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Fintech",
+  "base": "Delhi",
+  "notes": "Co-founder Indifi; ex-Canaan India; IAN."
+ },
+ {
+  "investor": "Aman Gupta",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer brands",
+  "base": "Delhi",
+  "notes": "Co-founder boAt; Shark Tank India."
+ },
+ {
+  "investor": "Amit Jain",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Auto, consumer tech",
+  "base": "Jaipur",
+  "notes": "Founder CarDekho; Shark Tank India."
+ },
+ {
+  "investor": "Amit Ranjan",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer internet",
+  "base": "Delhi",
+  "notes": "Co-founder SlideShare."
+ },
+ {
+  "investor": "Amrish Rau",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Fintech",
+  "base": "Bengaluru",
+  "notes": "CEO, Pine Labs (ex-Citrus Pay)."
+ },
+ {
+  "investor": "Anand Chandrasekaran",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer, AI",
+  "base": "Bengaluru / US",
+  "notes": "Ex-Bharti Airtel, Facebook."
+ },
+ {
+  "investor": "Anand Mahindra",
+  "category": "Individual angel",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Mobility, consumer",
+  "base": "Mumbai",
+  "notes": "Chairman, Mahindra Group."
+ },
+ {
+  "investor": "Ankit Nagori",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Food, consumer",
+  "base": "Bengaluru",
+  "notes": "Co-founder Curefoods; ex-Flipkart."
+ },
+ {
+  "investor": "Ankur Warikoo",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer, edtech",
+  "base": "Delhi",
+  "notes": "Founder, nearbuy; content creator."
+ },
+ {
+  "investor": "Anupam Mittal",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer tech",
+  "base": "Mumbai",
+  "notes": "Founder, Shaadi.com / People Group; Shark Tank India."
+ },
+ {
+  "investor": "Apoorva Ranjan Sharma",
+  "category": "Individual angel",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "Co-founder Venture Catalysts."
+ },
+ {
+  "investor": "Aprameya Radhakrishna",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer, social",
+  "base": "Bengaluru",
+  "notes": "Co-founder TaxiForSure, Koo."
+ },
+ {
+  "investor": "Ashish Kashyap",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Fintech, consumer",
+  "base": "Delhi",
+  "notes": "Founder INDmoney / ibibo."
+ },
+ {
+  "investor": "Ashneer Grover",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Fintech, consumer",
+  "base": "Delhi",
+  "notes": "Co-founder BharatPe (ex); Third Unicorn."
+ },
+ {
+  "investor": "Bhavin Turakhia",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "SaaS, fintech",
+  "base": "Mumbai / Dubai",
+  "notes": "Founder Zeta, Flock."
+ },
+ {
+  "investor": "Binny Bansal",
+  "category": "Individual angel",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Tech, consumer",
+  "base": "Bengaluru",
+  "notes": "Co-founder, Flipkart; xto10x; founded OppDoor."
+ },
+ {
+  "investor": "Deep Kalra",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Travel, consumer",
+  "base": "Gurugram",
+  "notes": "Founder MakeMyTrip."
+ },
+ {
+  "investor": "Deepinder Goyal",
+  "category": "Individual angel",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Deeptech, aerospace, consumer",
+  "base": "Gurugram",
+  "notes": "Founder Zomato/Eternal; personally backs deeptech."
+ },
+ {
+  "investor": "Dinesh Agarwal",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "B2B commerce",
+  "base": "Noida",
+  "notes": "Founder IndiaMART."
+ },
+ {
+  "investor": "Divyank Turakhia",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Ad-tech, tech",
+  "base": "Dubai",
+  "notes": "Founder Media.net."
+ },
+ {
+  "investor": "Farid Ahsan",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Social, content",
+  "base": "Bengaluru",
+  "notes": "Co-founder ShareChat."
+ },
+ {
+  "investor": "Gaurav Munjal",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Edtech, consumer",
+  "base": "Bengaluru",
+  "notes": "Co-founder Unacademy."
+ },
+ {
+  "investor": "Ghazal Alagh",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "D2C",
+  "base": "Gurugram",
+  "notes": "Co-founder Mamaearth (Honasa)."
+ },
+ {
+  "investor": "Girish Mathrubootham",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "SaaS, AI",
+  "base": "Chennai",
+  "notes": "Founder, Freshworks; Together Fund."
+ },
+ {
+  "investor": "Harsh Jain",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Gaming, consumer",
+  "base": "Mumbai",
+  "notes": "Co-founder Dream11."
+ },
+ {
+  "investor": "Hitesh Oberoi",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer internet",
+  "base": "Noida",
+  "notes": "MD & CEO, Info Edge."
+ },
+ {
+  "investor": "Jitendra Gupta",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Fintech",
+  "base": "Bengaluru",
+  "notes": "Founder Jupiter (ex-Citrus Pay)."
+ },
+ {
+  "investor": "Kanwaljit Singh",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer brands",
+  "base": "Mumbai",
+  "notes": "Founder Fireside Ventures."
+ },
+ {
+  "investor": "Kashyap Deorah",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Mobility, tech",
+  "base": "Bengaluru",
+  "notes": "Founder HyperTrack."
+ },
+ {
+  "investor": "Kavin Bharti Mittal",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer tech",
+  "base": "Delhi",
+  "notes": "Founder Hike."
+ },
+ {
+  "investor": "Kris Gopalakrishnan",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Deeptech, health",
+  "base": "Bengaluru",
+  "notes": "Infosys co-founder; Axilor."
+ },
+ {
+  "investor": "Krishna Mehra",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "SaaS, AI",
+  "base": "Bengaluru / US",
+  "notes": "Ex-Meta; angel investor."
+ },
+ {
+  "investor": "Kunal Bahl",
+  "category": "Individual angel",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Consumer, fintech",
+  "base": "Delhi",
+  "notes": "Co-founder Snapdeal; Titan Capital."
+ },
+ {
+  "investor": "Kunal Khattar",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer",
+  "base": "Delhi",
+  "notes": "Founder AdvantEdge Founders."
+ },
+ {
+  "investor": "Kunal Shah",
+  "category": "Individual angel",
+  "stage_focus": "Pre-seed to Series A",
+  "sector_focus": "Fintech, consumer",
+  "base": "Bengaluru",
+  "notes": "Founder, CRED (ex-FreeCharge). Among India's most prolific angels."
+ },
+ {
+  "investor": "Lalit Keshre",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Fintech",
+  "base": "Bengaluru",
+  "notes": "Co-founder & CEO Groww."
+ },
+ {
+  "investor": "Mukesh Bansal",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Health, consumer",
+  "base": "Bengaluru",
+  "notes": "Founder Myntra, Cult.fit; Meraki Labs."
+ },
+ {
+  "investor": "Namita Thapar",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Health, consumer",
+  "base": "Pune",
+  "notes": "Emcure Pharma; Shark Tank India."
+ },
+ {
+  "investor": "Nandan Nilekani",
+  "category": "Individual angel",
+  "stage_focus": "Series A to Growth",
+  "sector_focus": "Tech, fintech",
+  "base": "Bengaluru",
+  "notes": "Infosys co-founder; Fundamentum."
+ },
+ {
+  "investor": "Nikhil Kamath",
+  "category": "Individual angel",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Consumer, proptech",
+  "base": "Bengaluru",
+  "notes": "Co-founder Zerodha; Gruhas; WTFund."
+ },
+ {
+  "investor": "Nithin Kamath",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Fintech, climate, health",
+  "base": "Bengaluru",
+  "notes": "Co-founder Zerodha; Rainmatter."
+ },
+ {
+  "investor": "Pallav Nadhani",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "SaaS",
+  "base": "Bengaluru",
+  "notes": "Founder FusionCharts."
+ },
+ {
+  "investor": "Peyush Bansal",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer",
+  "base": "Delhi",
+  "notes": "Founder Lenskart; Shark Tank India."
+ },
+ {
+  "investor": "Rahul Garg",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "B2B, industrial",
+  "base": "Delhi",
+  "notes": "Founder Moglix."
+ },
+ {
+  "investor": "Rajan Anandan",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Tech",
+  "base": "Bengaluru",
+  "notes": "MD Peak XV (Surge); historically very active angel."
+ },
+ {
+  "investor": "Rajesh Sawhney",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer tech",
+  "base": "Mumbai",
+  "notes": "Founder, GSF Accelerator / InnerChef."
+ },
+ {
+  "investor": "Rajiv Srivatsa",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer",
+  "base": "Bengaluru",
+  "notes": "Co-founder Urban Ladder."
+ },
+ {
+  "investor": "Ramakant Sharma",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer, home",
+  "base": "Bengaluru",
+  "notes": "Co-founder, Livspace."
+ },
+ {
+  "investor": "Ravi Garikipati",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Deeptech, AI",
+  "base": "Bengaluru",
+  "notes": "Ex-Flipkart CTO; Davos Ventures."
+ },
+ {
+  "investor": "Ritesh Agarwal",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer, hospitality",
+  "base": "Gurugram",
+  "notes": "Founder, OYO."
+ },
+ {
+  "investor": "Ritesh Malik",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer, proptech",
+  "base": "Delhi",
+  "notes": "Founder Innov8 / Plus."
+ },
+ {
+  "investor": "Rohan Murty",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "SaaS, edtech",
+  "base": "Bengaluru",
+  "notes": "Founder Soroco."
+ },
+ {
+  "investor": "Rohit Bansal",
+  "category": "Individual angel",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Consumer, fintech",
+  "base": "Delhi",
+  "notes": "Co-founder Snapdeal; Titan Capital."
+ },
+ {
+  "investor": "Ronnie Screwvala",
+  "category": "Individual angel",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Edtech, media, consumer",
+  "base": "Mumbai",
+  "notes": "upGrad; Unilazer."
+ },
+ {
+  "investor": "Sachin Bansal",
+  "category": "Individual angel",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Fintech",
+  "base": "Bengaluru",
+  "notes": "Co-founder Flipkart; founder Navi."
+ },
+ {
+  "investor": "Sahil Barua",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Logistics",
+  "base": "Gurugram",
+  "notes": "Co-founder Delhivery."
+ },
+ {
+  "investor": "Sanjay Mehta",
+  "category": "Individual angel",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech",
+  "base": "Mumbai",
+  "notes": "Founder 100X.VC."
+ },
+ {
+  "investor": "Sanjeev Bikhchandani",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer internet",
+  "base": "Noida",
+  "notes": "Founder Info Edge (Naukri)."
+ },
+ {
+  "investor": "Sharad Sharma",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Product tech",
+  "base": "Bengaluru",
+  "notes": "Co-founder iSPIRT."
+ },
+ {
+  "investor": "Shashank ND",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Healthtech",
+  "base": "Bengaluru",
+  "notes": "Founder Practo."
+ },
+ {
+  "investor": "Sriharsha Majety",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Consumer tech",
+  "base": "Bengaluru",
+  "notes": "Co-founder & CEO Swiggy."
+ },
+ {
+  "investor": "Sujeet Kumar",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "B2B commerce",
+  "base": "Bengaluru",
+  "notes": "Co-founder Udaan."
+ },
+ {
+  "investor": "T.V. Mohandas Pai",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Health, edtech",
+  "base": "Bengaluru",
+  "notes": "Aarin Capital; ex-Infosys."
+ },
+ {
+  "investor": "Utsav Somani",
+  "category": "Individual angel",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech",
+  "base": "India",
+  "notes": "iSeed; ex-AngelList India."
+ },
+ {
+  "investor": "Vaibhav Domkundwar",
+  "category": "Individual angel",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech",
+  "base": "Mumbai",
+  "notes": "Founder Better Capital."
+ },
+ {
+  "investor": "Varun Alagh",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "D2C",
+  "base": "Gurugram",
+  "notes": "Co-founder Mamaearth (Honasa)."
+ },
+ {
+  "investor": "Vidit Aatrey",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Commerce",
+  "base": "Bengaluru",
+  "notes": "Co-founder Meesho."
+ },
+ {
+  "investor": "Vijay Shekhar Sharma",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Fintech, consumer",
+  "base": "Noida",
+  "notes": "Founder, Paytm."
+ },
+ {
+  "investor": "Vineeta Singh",
+  "category": "Individual angel",
+  "stage_focus": "Seed",
+  "sector_focus": "Beauty, consumer",
+  "base": "Mumbai",
+  "notes": "Co-founder SUGAR Cosmetics; Shark Tank India."
+ },
+ {
+  "investor": "360 ONE Asset (formerly IIFL Wealth)",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth / pre-IPO / venture",
+  "sector_focus": "Multi-sector, tech",
+  "base": "Mumbai",
+  "notes": "Launched early-stage/venture funds (2025)."
+ },
+ {
+  "investor": "Avendus Capital (Future Leaders Fund)",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth",
+  "sector_focus": "Tech, consumer",
+  "base": "Mumbai",
+  "notes": "Investment bank + growth funds."
+ },
+ {
+  "investor": "ChrysCapital",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth / buyout",
+  "sector_focus": "Financial services, healthcare, consumer, tech",
+  "base": "Delhi / Mumbai",
+  "notes": "One of India's largest homegrown PE firms."
+ },
+ {
+  "investor": "Creaegis",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth",
+  "sector_focus": "Health, tech",
+  "base": "Mumbai",
+  "notes": "Mid-market growth."
+ },
+ {
+  "investor": "EverSource Capital",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth",
+  "sector_focus": "Climate, green infra",
+  "base": "Mumbai",
+  "notes": "Everstone + Lightsource bp; Green Growth Equity Fund."
+ },
+ {
+  "investor": "Everstone Capital",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth / buyout",
+  "sector_focus": "Consumer, health, food, tech",
+  "base": "Mumbai / Singapore",
+  "notes": "Also EverSource (climate) and Everstone Ventures."
+ },
+ {
+  "investor": "Faering Capital",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth",
+  "sector_focus": "Financial services, consumer, health",
+  "base": "Mumbai",
+  "notes": "Mid-market."
+ },
+ {
+  "investor": "Gaja Capital",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth",
+  "sector_focus": "Education, consumer, financial services",
+  "base": "Mumbai",
+  "notes": "Mid-market growth PE."
+ },
+ {
+  "investor": "HDFC Capital Advisors",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth / real estate / proptech",
+  "sector_focus": "Affordable housing, proptech",
+  "base": "Mumbai",
+  "notes": "Runs H-CARE funds and an affordable-housing tech fund backing proptech startups."
+ },
+ {
+  "investor": "ICICI Venture",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth / buyout / real estate",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "One of India's oldest alternative asset managers."
+ },
+ {
+  "investor": "InCred Alternative Investments",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth / pre-IPO / credit",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "InCred group."
+ },
+ {
+  "investor": "Kedaara Capital",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth / buyout",
+  "sector_focus": "Consumer, health, financial services",
+  "base": "Mumbai",
+  "notes": "Partnered with Clayton Dubilier & Rice. Lenskart, Vishal Mega Mart."
+ },
+ {
+  "investor": "Kotak Alternate Asset Managers",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth / pre-IPO / special situations",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "Kotak Mahindra group; also Kotak Investment Advisors."
+ },
+ {
+  "investor": "Lighthouse Funds",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth",
+  "sector_focus": "Consumer, health",
+  "base": "Mumbai",
+  "notes": "Mid-market consumer PE."
+ },
+ {
+  "investor": "Motilal Oswal Alternates",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth",
+  "sector_focus": "Consumer, financial services",
+  "base": "Mumbai",
+  "notes": "India Business Excellence Funds."
+ },
+ {
+  "investor": "Multiples Alternate Asset Management",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth / buyout",
+  "sector_focus": "Financial services, consumer, tech, health",
+  "base": "Mumbai",
+  "notes": "Renuka Ramnath. PVR, Delhivery."
+ },
+ {
+  "investor": "Neo Asset Management",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth / private credit",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "Private credit and infrastructure."
+ },
+ {
+  "investor": "Paragon Partners",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth / buyout",
+  "sector_focus": "Mid-market multi-sector",
+  "base": "Mumbai",
+  "notes": "Mid-market control deals."
+ },
+ {
+  "investor": "Samara Capital",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth / buyout",
+  "sector_focus": "Consumer, health, financial services",
+  "base": "Mumbai",
+  "notes": "Mid-market."
+ },
+ {
+  "investor": "Sixth Sense Ventures",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Series B to Growth",
+  "sector_focus": "Consumer, D2C",
+  "base": "Mumbai",
+  "notes": "Consumer-focused growth fund."
+ },
+ {
+  "investor": "Tata Capital Growth Fund",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth",
+  "sector_focus": "Multi-sector, health",
+  "base": "Mumbai",
+  "notes": "Tata Capital PE arm."
+ },
+ {
+  "investor": "True North",
+  "category": "Private equity (domestic)",
+  "stage_focus": "Growth / buyout",
+  "sector_focus": "Financial services, health, consumer",
+  "base": "Mumbai",
+  "notes": "Formerly India Value Fund."
+ },
+ {
+  "investor": "Accel-KKR",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth",
+  "sector_focus": "SaaS",
+  "base": "US",
+  "notes": "Software growth equity."
+ },
+ {
+  "investor": "Advent International",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth / buyout",
+  "sector_focus": "Health, financial services",
+  "base": "Mumbai",
+  "notes": "Large Indian buyouts."
+ },
+ {
+  "investor": "Apollo Global",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Private credit",
+  "sector_focus": "Multi-sector",
+  "base": "NY",
+  "notes": "Private credit in India."
+ },
+ {
+  "investor": "Bain Capital",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth / buyout",
+  "sector_focus": "Financial services, consumer",
+  "base": "Mumbai",
+  "notes": "Axis Bank stake."
+ },
+ {
+  "investor": "Blackstone",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Buyout / real estate",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai / NY",
+  "notes": "India's largest real-estate investor."
+ },
+ {
+  "investor": "Brookfield",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Infra / real estate",
+  "sector_focus": "Real estate, infra",
+  "base": "Mumbai",
+  "notes": "Large India real-estate/infra."
+ },
+ {
+  "investor": "Carlyle",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth / buyout",
+  "sector_focus": "Financial services, health",
+  "base": "Mumbai",
+  "notes": "SBI Card, PNB Housing."
+ },
+ {
+  "investor": "EQT (incl. Baring PE Asia)",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Buyout",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "Baring PE Asia acquired by EQT (2022)."
+ },
+ {
+  "investor": "General Atlantic",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth",
+  "sector_focus": "Tech, consumer, fintech",
+  "base": "Mumbai",
+  "notes": "Byju's, PhonePe, NoBroker."
+ },
+ {
+  "investor": "Goldman Sachs Asset Management",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth / private credit",
+  "sector_focus": "Multi-sector",
+  "base": "Bengaluru / NY",
+  "notes": "PE & private credit in India."
+ },
+ {
+  "investor": "Insight Partners",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth",
+  "sector_focus": "SaaS",
+  "base": "New York",
+  "notes": "Indian SaaS growth."
+ },
+ {
+  "investor": "KKR",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth / buyout",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai / NY",
+  "notes": "Jio, Reliance Retail."
+ },
+ {
+  "investor": "L Catterton Asia",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth",
+  "sector_focus": "Consumer brands",
+  "base": "Singapore",
+  "notes": "Consumer-specialist PE."
+ },
+ {
+  "investor": "Lightrock",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth",
+  "sector_focus": "Fintech, climate, health",
+  "base": "Mumbai / Liechtenstein",
+  "notes": "LGT-backed impact growth."
+ },
+ {
+  "investor": "Morgan Stanley Private Equity Asia",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "Asia PE."
+ },
+ {
+  "investor": "Norwest Venture Partners India",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Series B to Growth",
+  "sector_focus": "Consumer, fintech, health",
+  "base": "Mumbai",
+  "notes": "Growth investing."
+ },
+ {
+  "investor": "OrbiMed Asia",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth",
+  "sector_focus": "Healthcare, life sciences",
+  "base": "Mumbai",
+  "notes": "Healthcare specialist."
+ },
+ {
+  "investor": "Partners Group",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Buyout / growth",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "Global private markets."
+ },
+ {
+  "investor": "Quadria Capital",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth",
+  "sector_focus": "Healthcare",
+  "base": "Singapore / India",
+  "notes": "Asia healthcare PE."
+ },
+ {
+  "investor": "Sofina",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth",
+  "sector_focus": "Consumer tech",
+  "base": "Brussels",
+  "notes": "Byju's, Swiggy."
+ },
+ {
+  "investor": "TPG (incl. The Rise Fund)",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth",
+  "sector_focus": "Health, financial services, climate",
+  "base": "Mumbai",
+  "notes": "Rise Fund for impact."
+ },
+ {
+  "investor": "Warburg Pincus",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth / buyout",
+  "sector_focus": "Financial services, consumer",
+  "base": "Mumbai",
+  "notes": "Long India history."
+ },
+ {
+  "investor": "WestBridge Capital",
+  "category": "Private equity / growth (global)",
+  "stage_focus": "Growth",
+  "sector_focus": "Tech, financial services, consumer",
+  "base": "Bengaluru / Mauritius",
+  "notes": "Former Sequoia India founders. Long-hold growth investor."
+ },
+ {
+  "investor": "Ankur Capital",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed",
+  "sector_focus": "Agri, health, deeptech, climate",
+  "base": "Mumbai",
+  "notes": "Science-led impact."
+ },
+ {
+  "investor": "Aum Ventures",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Spacetech, AI, semiconductors, defence, robotics",
+  "base": "Mumbai",
+  "notes": "India Innovation Fund II first close ₹225 Cr (Aug 2026)."
+ },
+ {
+  "investor": "Avaana Capital",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Climate, sustainability",
+  "base": "Mumbai",
+  "notes": "Climate fund."
+ },
+ {
+  "investor": "Bharat Innovation Fund",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Deeptech, health, fintech",
+  "base": "Bengaluru",
+  "notes": "Deeptech & digital infra."
+ },
+ {
+  "investor": "Capital-A",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Aerospace, robotics, energy transition, industrial hardware",
+  "base": "Bengaluru",
+  "notes": "Ankit Kedia; Fund II first close ₹160 Cr (Apr 2026)."
+ },
+ {
+  "investor": "Celesta Capital",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Deeptech, semiconductors",
+  "base": "US / India",
+  "notes": "Deeptech across US & India."
+ },
+ {
+  "investor": "Endiya Partners",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Deeptech, health, enterprise",
+  "base": "Hyderabad",
+  "notes": "Product & life-sciences focus."
+ },
+ {
+  "investor": "Exfinity Venture Partners",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Deeptech, enterprise",
+  "base": "Bengaluru",
+  "notes": "Tech-focused."
+ },
+ {
+  "investor": "HealthQuad",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "Healthtech",
+  "base": "Mumbai / Bengaluru",
+  "notes": "Quadria-backed healthtech fund."
+ },
+ {
+  "investor": "Ideaspring Capital",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Deeptech, enterprise",
+  "base": "Bengaluru",
+  "notes": "Tech IP-led."
+ },
+ {
+  "investor": "Inflexor Ventures",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Deeptech, science & engineering-led",
+  "base": "Mumbai / Bengaluru",
+  "notes": "Fund III target ₹1,250 Cr; ₹400 Cr first close (Jul 2026)."
+ },
+ {
+  "investor": "Kalaari CXXO",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed",
+  "sector_focus": "Women-led startups",
+  "base": "Bengaluru",
+  "notes": "Kalaari's women-founder program."
+ },
+ {
+  "investor": "Lumikai",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Gaming, interactive media",
+  "base": "Bengaluru",
+  "notes": "India's first gaming-focused fund."
+ },
+ {
+  "investor": "Merak Ventures",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Deeptech",
+  "base": "Delhi",
+  "notes": "Deeptech-focused."
+ },
+ {
+  "investor": "Omnivore",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "Agritech, food systems, climate",
+  "base": "Mumbai",
+  "notes": "DeHaat, Arya."
+ },
+ {
+  "investor": "Pi Ventures",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "AI, deeptech, health",
+  "base": "Bengaluru",
+  "notes": "Deeptech specialist."
+ },
+ {
+  "investor": "Piper Serica (Bharat Tech Fund)",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Series A to Growth",
+  "sector_focus": "Strategic deeptech",
+  "base": "Mumbai",
+  "notes": "₹800 Cr Bharat Tech Fund, ₹300 Cr first close (Aug 2026)."
+ },
+ {
+  "investor": "QED Investors",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Series A to C",
+  "sector_focus": "Fintech",
+  "base": "US",
+  "notes": "Fintech specialist; Indian bets incl. Kreditbee."
+ },
+ {
+  "investor": "Quona Capital",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "Inclusive fintech",
+  "base": "US / India",
+  "notes": "Fintech in emerging markets."
+ },
+ {
+  "investor": "Ribbit Capital",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Series A to Growth",
+  "sector_focus": "Fintech",
+  "base": "US",
+  "notes": "Indian fintech bets incl. Groww, CRED."
+ },
+ {
+  "investor": "SheCapital",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed",
+  "sector_focus": "Women-led startups",
+  "base": "Delhi",
+  "notes": "Women-founder fund."
+ },
+ {
+  "investor": "Somerset Indus Capital",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Growth",
+  "sector_focus": "Healthcare",
+  "base": "Mumbai",
+  "notes": "Healthcare-focused."
+ },
+ {
+  "investor": "Speciale Invest",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Deeptech, spacetech, climate",
+  "base": "Chennai",
+  "notes": "Agnikul (early)."
+ },
+ {
+  "investor": "Theia Ventures",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed",
+  "sector_focus": "Climate, deeptech",
+  "base": "India",
+  "notes": "Early-stage climate."
+ },
+ {
+  "investor": "Transition VC",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed",
+  "sector_focus": "Climate tech",
+  "base": "India",
+  "notes": "Early-stage climate."
+ },
+ {
+  "investor": "Yali Capital",
+  "category": "Sector-specialist VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Deeptech, semis, health",
+  "base": "Bengaluru",
+  "notes": "Deeptech fund."
+ },
+ {
+  "investor": "100X.VC",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech",
+  "base": "Mumbai",
+  "notes": "iSAFE notes; cohort-based. Sanjay Mehta."
+ },
+ {
+  "investor": "2am VC",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech",
+  "base": "India",
+  "notes": "Pre-seed."
+ },
+ {
+  "investor": "Activate",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed",
+  "sector_focus": "AI-native startups",
+  "base": "Bengaluru",
+  "notes": "Aakrit Vaish. Closed maiden $105M fund (Sep 2026)."
+ },
+ {
+  "investor": "All In Capital",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Consumer, tech",
+  "base": "Delhi",
+  "notes": "Among most active in 2025 (Inc42)."
+ },
+ {
+  "investor": "Better Capital",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech, AI",
+  "base": "Mumbai / Bengaluru",
+  "notes": "Vaibhav Domkundwar."
+ },
+ {
+  "investor": "Contrarian Vision Ventures",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed",
+  "sector_focus": "Tech",
+  "base": "Bengaluru",
+  "notes": "Early-stage."
+ },
+ {
+  "investor": "DeVC India",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Tech",
+  "base": "India",
+  "notes": "Decentralized, founder-network-led seed fund; active in 2025."
+ },
+ {
+  "investor": "DSG Consumer Partners",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Consumer brands",
+  "base": "Mumbai / Singapore",
+  "notes": "Sequoia-alumni-founded consumer fund."
+ },
+ {
+  "investor": "Gemba Capital",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Tech",
+  "base": "Delhi",
+  "notes": "Early cheques."
+ },
+ {
+  "investor": "Huddle Ventures",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Tech",
+  "base": "Delhi",
+  "notes": "Accelerator-cum-fund."
+ },
+ {
+  "investor": "India Quotient",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed",
+  "sector_focus": "Bharat consumer, fintech",
+  "base": "Mumbai",
+  "notes": "ShareChat, Sugar."
+ },
+ {
+  "investor": "Ivycap Ventures",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai / Delhi",
+  "notes": "IIT alumni-backed VC."
+ },
+ {
+  "investor": "Java Capital",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Tech",
+  "base": "Bengaluru",
+  "notes": "Early cheques."
+ },
+ {
+  "investor": "Kae Capital",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Consumer, SaaS, gaming",
+  "base": "Mumbai",
+  "notes": "Sasha Mirchandani."
+ },
+ {
+  "investor": "Kairon Capital",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Consumer",
+  "base": "India",
+  "notes": "Deepankur Malhotra; first close of inaugural fund (Jan 2026)."
+ },
+ {
+  "investor": "Leo Capital",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "SaaS, consumer, fintech",
+  "base": "Delhi / Singapore",
+  "notes": "Early-stage."
+ },
+ {
+  "investor": "Neon Fund",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "SaaS, AI",
+  "base": "India",
+  "notes": "Fund III targeting SaaS/AI."
+ },
+ {
+  "investor": "Orios Venture Partners",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Tech",
+  "base": "Mumbai",
+  "notes": "Rehan Yar Khan."
+ },
+ {
+  "investor": "Pentathlon Ventures",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed",
+  "sector_focus": "Enterprise tech",
+  "base": "Bengaluru",
+  "notes": "Early-stage."
+ },
+ {
+  "investor": "Point One Capital",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "SaaS, AI",
+  "base": "Bengaluru",
+  "notes": "Early-stage."
+ },
+ {
+  "investor": "Riverwalk Holdings",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Consumer, food",
+  "base": "Delhi",
+  "notes": "Consumer brands."
+ },
+ {
+  "investor": "Rukam Capital",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Consumer brands",
+  "base": "Delhi",
+  "notes": "Archana Jahagirdar."
+ },
+ {
+  "investor": "Sauce.vc",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Consumer brands",
+  "base": "Delhi",
+  "notes": "D2C specialist."
+ },
+ {
+  "investor": "Seafund",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed",
+  "sector_focus": "Deeptech, B2B",
+  "base": "Bengaluru",
+  "notes": "Early-stage."
+ },
+ {
+  "investor": "Titan Capital",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Consumer, fintech, SaaS",
+  "base": "Gurugram",
+  "notes": "Kunal Bahl & Rohit Bansal (Snapdeal). Very active seed investor."
+ },
+ {
+  "investor": "Together Fund",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "AI, SaaS",
+  "base": "Chennai / Bengaluru",
+  "notes": "Girish Mathrubootham (Freshworks) & others."
+ },
+ {
+  "investor": "Turbostart",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed",
+  "sector_focus": "Tech",
+  "base": "Chennai / Bengaluru",
+  "notes": "Seed fund + program."
+ },
+ {
+  "investor": "Unicorn India Ventures",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Tech, deeptech",
+  "base": "Mumbai",
+  "notes": "Early-stage VC."
+ },
+ {
+  "investor": "Upsparks",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "Tech",
+  "base": "Bengaluru",
+  "notes": "Founder-friendly pre-seed."
+ },
+ {
+  "investor": "V3 Ventures",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Consumer",
+  "base": "Mumbai",
+  "notes": "Consumer-focused fund."
+ },
+ {
+  "investor": "Waterbridge Ventures",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed",
+  "sector_focus": "Tech",
+  "base": "Mumbai",
+  "notes": "Early-stage."
+ },
+ {
+  "investor": "WEH Ventures",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed",
+  "sector_focus": "Tech",
+  "base": "Delhi",
+  "notes": "First close of ₹250 Cr Fund III (Sep 2026)."
+ },
+ {
+  "investor": "Wyser Capital",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Enterprise & agentic AI",
+  "base": "India",
+  "notes": "Maiden ₹120 Cr fund, first close Feb 2026."
+ },
+ {
+  "investor": "Zeropearl VC",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Pre-seed to Seed",
+  "sector_focus": "Tech",
+  "base": "India",
+  "notes": "Solo GP Bipin Shah; Fund I closed at ₹159 Cr (2026)."
+ },
+ {
+  "investor": "ADIA (Abu Dhabi Investment Authority)",
+  "category": "Sovereign / pension",
+  "stage_focus": "Growth / late",
+  "sector_focus": "Multi-sector",
+  "base": "Abu Dhabi",
+  "notes": "Jio, Lenskart."
+ },
+ {
+  "investor": "CDPQ",
+  "category": "Sovereign / pension",
+  "stage_focus": "Growth / late",
+  "sector_focus": "Infra, tech",
+  "base": "Montreal",
+  "notes": "India platforms."
+ },
+ {
+  "investor": "CPP Investments",
+  "category": "Sovereign / pension",
+  "stage_focus": "Growth / late",
+  "sector_focus": "Tech, infra",
+  "base": "Toronto",
+  "notes": "Large Indian portfolio."
+ },
+ {
+  "investor": "GIC",
+  "category": "Sovereign / pension",
+  "stage_focus": "Growth / late",
+  "sector_focus": "Multi-sector, real estate",
+  "base": "Singapore",
+  "notes": "Large India exposure."
+ },
+ {
+  "investor": "Mubadala",
+  "category": "Sovereign / pension",
+  "stage_focus": "Growth / late",
+  "sector_focus": "Tech, health",
+  "base": "Abu Dhabi",
+  "notes": "Jio, Reliance Retail."
+ },
+ {
+  "investor": "National Investment and Infrastructure Fund (NIIF)",
+  "category": "Sovereign / pension",
+  "stage_focus": "Growth",
+  "sector_focus": "Infra, climate, fintech",
+  "base": "Mumbai",
+  "notes": "India's quasi-sovereign fund; also NIIF Fund of Funds."
+ },
+ {
+  "investor": "Ontario Teachers' Pension Plan",
+  "category": "Sovereign / pension",
+  "stage_focus": "Growth / late",
+  "sector_focus": "Tech, financial services",
+  "base": "Toronto",
+  "notes": "Indian growth deals."
+ },
+ {
+  "investor": "Public Investment Fund (PIF)",
+  "category": "Sovereign / pension",
+  "stage_focus": "Growth",
+  "sector_focus": "Multi-sector",
+  "base": "Riyadh",
+  "notes": "Reliance stakes."
+ },
+ {
+  "investor": "Qatar Investment Authority (QIA)",
+  "category": "Sovereign / pension",
+  "stage_focus": "Growth / late",
+  "sector_focus": "Tech, consumer",
+  "base": "Doha",
+  "notes": "Reliance Retail, Byju's."
+ },
+ {
+  "investor": "Temasek",
+  "category": "Sovereign / pension",
+  "stage_focus": "Growth / late",
+  "sector_focus": "Multi-sector",
+  "base": "Singapore",
+  "notes": "Major India investor (Zomato, Pine Labs)."
+ },
+ {
+  "investor": "B Capital",
+  "category": "VC – Global firm, India practice",
+  "stage_focus": "Series B to Growth",
+  "sector_focus": "Fintech, health, enterprise",
+  "base": "Singapore / Mumbai",
+  "notes": "Byju's, Khatabook."
+ },
+ {
+  "investor": "BEENEXT",
+  "category": "VC – Global firm, India practice",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Consumer tech, SaaS",
+  "base": "Singapore / India",
+  "notes": "Japanese-founded; also BEENEXT Emerging Asia."
+ },
+ {
+  "investor": "Bessemer Venture Partners India",
+  "category": "VC – Global firm, India practice",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "SaaS, consumer, health, fintech",
+  "base": "Bengaluru",
+  "notes": "Launched India-focused fund 2025. Swiggy, Urban Company (early)."
+ },
+ {
+  "investor": "Eight Roads Ventures India",
+  "category": "VC – Global firm, India practice",
+  "stage_focus": "Series A to C",
+  "sector_focus": "Fintech, health, consumer",
+  "base": "Bengaluru / Mumbai",
+  "notes": "Fidelity International-backed."
+ },
+ {
+  "investor": "General Catalyst India",
+  "category": "VC – Global firm, India practice",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Tech, fintech, health, consumer",
+  "base": "Bengaluru / Mumbai",
+  "notes": "Absorbed Venture Highway (2024)."
+ },
+ {
+  "investor": "Jungle Ventures",
+  "category": "VC – Global firm, India practice",
+  "stage_focus": "Series A to Growth",
+  "sector_focus": "Consumer tech, B2B SaaS",
+  "base": "Singapore / Mumbai",
+  "notes": "SEA + India. Livspace, Kissht."
+ },
+ {
+  "investor": "Khosla Ventures",
+  "category": "VC – Global firm, India practice",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Deeptech, health, fintech",
+  "base": "Menlo Park",
+  "notes": "Has backed Indian cos (e.g., Fyle)."
+ },
+ {
+  "investor": "Lightbox Ventures",
+  "category": "VC – Global firm, India practice",
+  "stage_focus": "Series A to B",
+  "sector_focus": "Consumer tech",
+  "base": "Mumbai",
+  "notes": "Rebel Foods, Furlenco."
+ },
+ {
+  "investor": "Rebright Partners",
+  "category": "VC – Global firm, India practice",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Tech",
+  "base": "Japan / India",
+  "notes": "Japan-based early-stage fund active in India."
+ },
+ {
+  "investor": "Saama Capital",
+  "category": "VC – Global firm, India practice",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Fintech, consumer, B2B",
+  "base": "Palo Alto / India",
+  "notes": "Early investor in many Indian startups."
+ },
+ {
+  "investor": "Sequoia Capital (US)",
+  "category": "VC – Global firm, India practice",
+  "stage_focus": "Series A to Growth",
+  "sector_focus": "Tech",
+  "base": "Menlo Park",
+  "notes": "No India-focused fund after 2023 Peak XV split; occasional India-founder cross-border deals."
+ },
+ {
+  "investor": "Sistema Asia Fund",
+  "category": "VC – Global firm, India practice",
+  "stage_focus": "Series A to C",
+  "sector_focus": "Consumer tech, SaaS",
+  "base": "Singapore / India",
+  "notes": "Russia-based Sistema group fund."
+ },
+ {
+  "investor": "3one4 Capital",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "SaaS, fintech, media, deeptech",
+  "base": "Bengaluru",
+  "notes": "Licious, Jupiter, Darwinbox. Highly active."
+ },
+ {
+  "investor": "A91 Partners",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Series B to Growth",
+  "sector_focus": "Consumer, financial services, health, tech",
+  "base": "Mumbai",
+  "notes": "Growth fund; launched new fund 2025. Sugar Cosmetics, Bira 91."
+ },
+ {
+  "investor": "Accel India",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "SaaS, consumer, fintech, AI",
+  "base": "Bengaluru",
+  "notes": "Closed 8th India fund at $650M (2025). Runs Accel Atoms pre-seed program. Flipkart, Freshworks, Swiggy."
+ },
+ {
+  "investor": "Arkam Ventures",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "Bharat-focused fintech, consumer, enterprise",
+  "base": "Bengaluru",
+  "notes": "Jar, Kreditbee."
+ },
+ {
+  "investor": "Avataar Ventures",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Series A to Growth",
+  "sector_focus": "B2B SaaS, AI",
+  "base": "Bengaluru / Singapore",
+  "notes": "Preparing ~$400M Fund III (2026)."
+ },
+ {
+  "investor": "Blume Ventures",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Pre-seed to Series B",
+  "sector_focus": "Tech across sectors",
+  "base": "Mumbai / Bengaluru / Delhi",
+  "notes": "Among most active India VCs. Unacademy, Slice, Spinny. Blume Founders Fund for angels."
+ },
+ {
+  "investor": "Chiratae Ventures",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "Consumer, SaaS, health, deeptech",
+  "base": "Bengaluru",
+  "notes": "Formerly IDG Ventures India. Lenskart, Policybazaar."
+ },
+ {
+  "investor": "Elevation Capital",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Fintech, consumer, SaaS, AI",
+  "base": "Gurugram / Bengaluru",
+  "notes": "Formerly SAIF Partners India. New ~$500M early-stage Fund IX (2026); Elevation Holdings pre-IPO vehicle. Paytm, Urban Company."
+ },
+ {
+  "investor": "Finvolve",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Growth / pre-IPO",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "Multi-stage platform; first close ₹90 Cr of ₹250 Cr fund (Sep 2026)."
+ },
+ {
+  "investor": "Fireside Ventures",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "Consumer brands (D2C)",
+  "base": "Mumbai / Bengaluru",
+  "notes": "Mamaearth, boAt, Yoga Bar."
+ },
+ {
+  "investor": "Fundamentum Partnership",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Series B to Growth",
+  "sector_focus": "Tech",
+  "base": "Bengaluru",
+  "notes": "Co-founded by Nandan Nilekani & Sanjeev Aggarwal. Spinny, Fintech cos."
+ },
+ {
+  "investor": "Info Edge Ventures",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Consumer, B2B, SaaS",
+  "base": "Noida",
+  "notes": "Info Edge (Naukri) + Temasek fund. Also Info Edge strategic investments (Zomato, Policybazaar)."
+ },
+ {
+  "investor": "Iron Pillar",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Series B to Growth",
+  "sector_focus": "Deeptech, SaaS, consumer tech",
+  "base": "Mumbai / Bengaluru",
+  "notes": "Growth-stage fund."
+ },
+ {
+  "investor": "Kalaari Capital",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Tech, deeptech, consumer",
+  "base": "Bengaluru",
+  "notes": "Dream11, Myntra (early). Runs CXXO women-founder program."
+ },
+ {
+  "investor": "Lightspeed India Partners",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "Consumer, SaaS, fintech, AI",
+  "base": "Bengaluru / Delhi",
+  "notes": "India arm of Lightspeed. OYO, ShareChat, Udaan."
+ },
+ {
+  "investor": "Mettle Capital",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Tech",
+  "base": "India",
+  "notes": "Launched 2026 by ex-Peak XV partners Ashish Agrawal, Ishaan Mittal, Tejeshwi Sharma; reported $350–400M fund."
+ },
+ {
+  "investor": "Nexus Venture Partners",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "SaaS, AI, infra, consumer, fintech",
+  "base": "Mumbai / Bengaluru / Menlo Park",
+  "notes": "India–US. Zepto, Postman, Delhivery."
+ },
+ {
+  "investor": "Peak XV Partners",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Growth",
+  "sector_focus": "AI, fintech, consumer, SaaS, deeptech",
+  "base": "Bengaluru / Delhi / Singapore",
+  "notes": "Formerly Sequoia India & SEA (split 2023). Raised $1.3B across India Seed, India Venture & APAC funds (Feb 2026). Runs Surge accelerator."
+ },
+ {
+  "investor": "Physis Capital",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Pre-Series A to B",
+  "sector_focus": "Consumer tech, fintech, deeptech",
+  "base": "India",
+  "notes": "Closed ₹400 Cr maiden fund (May 2026)."
+ },
+ {
+  "investor": "Prime Venture Partners",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "Fintech, SaaS, health",
+  "base": "Bengaluru",
+  "notes": "MyGate, Mintifi, Happay."
+ },
+ {
+  "investor": "Stellaris Venture Partners",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Series A",
+  "sector_focus": "SaaS, consumer tech, fintech",
+  "base": "Bengaluru",
+  "notes": "Mamaearth (Honasa), Whatfix."
+ },
+ {
+  "investor": "Z47",
+  "category": "VC – India-focused (multi-stage)",
+  "stage_focus": "Seed to Series B",
+  "sector_focus": "Fintech, consumer, SaaS, AI",
+  "base": "Mumbai / Bengaluru",
+  "notes": "Formerly Matrix Partners India (rebranded 2024). Ola, Razorpay, Dailyhunt."
+ },
+ {
+  "investor": "Alteria Capital",
+  "category": "Venture debt / RBF",
+  "stage_focus": "Series A to Growth",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "2nd most active H1 2026 (48 deals)."
+ },
+ {
+  "investor": "Anicut Capital",
+  "category": "Venture debt / RBF",
+  "stage_focus": "Growth / debt",
+  "sector_focus": "Multi-sector",
+  "base": "Chennai",
+  "notes": "Equity and private credit."
+ },
+ {
+  "investor": "BlackSoil",
+  "category": "Venture debt / RBF",
+  "stage_focus": "Series A to Growth",
+  "sector_focus": "Multi-sector",
+  "base": "Mumbai",
+  "notes": "Highly active venture debt."
+ },
+ {
+  "investor": "EvolutionX Debt Capital",
+  "category": "Venture debt / RBF",
+  "stage_focus": "Growth",
+  "sector_focus": "Tech",
+  "base": "Singapore / India",
+  "notes": "DBS & Temasek-backed growth debt."
+ },
+ {
+  "investor": "GetVantage",
+  "category": "Venture debt / RBF",
+  "stage_focus": "Revenue-based financing",
+  "sector_focus": "D2C, SME",
+  "base": "Mumbai",
+  "notes": "RBF platform."
+ },
+ {
+  "investor": "InnoVen Capital",
+  "category": "Venture debt / RBF",
+  "stage_focus": "Series A to Growth",
+  "sector_focus": "Multi-sector",
+  "base": "Bengaluru",
+  "notes": "Temasek-linked venture debt."
+ },
+ {
+  "investor": "Klub",
+  "category": "Venture debt / RBF",
+  "stage_focus": "Revenue-based financing",
+  "sector_focus": "D2C, consumer",
+  "base": "Bengaluru",
+  "notes": "RBF platform."
+ },
+ {
+  "investor": "Northern Arc Capital",
+  "category": "Venture debt / RBF",
+  "stage_focus": "Debt",
+  "sector_focus": "Financial inclusion, NBFCs, startups",
+  "base": "Chennai",
+  "notes": "Debt platform."
+ },
+ {
+  "investor": "Recur Club",
+  "category": "Venture debt / RBF",
+  "stage_focus": "Revenue-based financing",
+  "sector_focus": "SaaS, D2C",
+  "base": "Mumbai",
+  "notes": "RBF marketplace."
+ },
+ {
+  "investor": "Stride Ventures",
+  "category": "Venture debt / RBF",
+  "stage_focus": "Series A to Growth",
+  "sector_focus": "Multi-sector",
+  "base": "Delhi / Mumbai",
+  "notes": "Most active India startup investor 2025–H1 2026 (Inc42)."
+ },
+ {
+  "investor": "Trifecta Capital",
+  "category": "Venture debt / RBF",
+  "stage_focus": "Series A to Growth",
+  "sector_focus": "Multi-sector",
+  "base": "Bengaluru / Mumbai",
+  "notes": "Venture debt + growth equity."
+ },
+ {
+  "investor": "Velocity",
+  "category": "Venture debt / RBF",
+  "stage_focus": "Revenue-based financing",
+  "sector_focus": "D2C",
+  "base": "Bengaluru",
+  "notes": "RBF lender."
+ },
+ {
+  "investor": "AJVC (A Junior VC)",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Pre-seed",
+  "sector_focus": "AI, SaaS, consumer tech",
+  "base": "Pune",
+  "notes": "Solo GP Aviral Bhatnagar (ex-Venture Highway). Maiden fund AJVC Trust closed at ~₹200 Cr (2025), 2x its ₹100 Cr target; backed by Novastar Partners FoF."
+ },
+ {
+  "investor": "Atomic Capital",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Early growth",
+  "sector_focus": "Consumer, consumer-tech, consumer enablers",
+  "base": "Mumbai",
+  "notes": "Maiden fund closed at ~$45.6M (₹400 Cr), 2025."
+ },
+ {
+  "investor": "Boundless Ventures",
+  "category": "Seed / Micro-VC",
+  "stage_focus": "Early stage",
+  "sector_focus": "AI-native startups",
+  "base": "India",
+  "notes": "Natasha Malpani (ex-Kae Capital); ~$23M (₹200 Cr) fund, 2025."
+ },
+ {
+  "investor": "Novastar Partners",
+  "category": "Fund of funds (private)",
+  "stage_focus": "Fund of funds",
+  "sector_focus": "India private markets",
+  "base": "India",
+  "notes": "India-focused private markets platform; first investment was an LP stake in AJVC."
+ }
+]

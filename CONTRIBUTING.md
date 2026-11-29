@@ -9,7 +9,7 @@ Thanks for helping keep this directory useful.
 4. Do not add personal email addresses, private contact details, speculative investment preferences, or unsupported claims.
 
 ## Adding organizations
-Add only a distinct organization with a public association to venture investing or angel investing in India. Explain its relevance with a public source. Keep the dataset at 100 entries unless updating the README count and documenting the scope change.
+Add only a distinct organization with a public association to venture investing or angel investing in India. Explain its relevance with a public source. The core `investors.csv` stays at 100 entries unless the README count is updated; broader additions go in `data/`.
 
 ## Pull requests
 Keep changes focused and explain the source and effect. Submit genuine corrections or improvements; do not open empty pull requests to pursue GitHub achievements.
